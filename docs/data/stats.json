@@ -1851,7 +1851,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "SEO Health Checker audits on-page SEO in one click. Check meta tags, headings, links, schema, images, keyword density and SEO health"
  },
  "dbnglnnbljaecjccjdigofnpfpjmefcg": {
   "name": "OnPage SEO Analyzer",
@@ -2417,7 +2418,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Scrape every comment on any Instagram post: username, text, likes and timestamp, exported to Excel, CSV or JSON."
  },
  "ikhgaepfjohjkiofcfepblfnodgboijp": {
   "name": "YouTube Comment Scraper: TubeHarvest",
@@ -2541,7 +2543,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Web data extraction tool with an easy point-and-click interface for modern web"
  },
  "bhgobenflkkhfcgkikejaaejenoddcmo": {
   "name": "Scrape Similar",
@@ -2557,7 +2560,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "A free web scraper for instant results. Scrape any website with one click. No coding required."
  },
  "aopgicojoddojlhodfdkmcbfjgainpff": {
   "name": "Scrape Sopify",
@@ -2912,7 +2916,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Check AEO/GEO AI content visibility and EEAT signals in your content."
  },
  "nhommoahpjgkbkhphkbfbbfaieafbjpj": {
   "name": "Advanced SEO/GEO Audit & Rank Checker",
@@ -3724,11 +3729,11 @@
  },
  "kehjgcedjhnepkjnnmlajcadbodeejpm": {
   "name": "geochecks GEO SEO AI Search Checker",
-  "users": 6,
+  "users": 5,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-18"
+  "fetched": "2026-11-28"
  },
  "gblklncgcjcinpjaaeafmmkjnfkihmfn": {
   "name": "Reddit Comment Scraper – Export to CSV + AI Brief",
@@ -3762,7 +3767,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "This Chrome extension helps you to open new Google Docs, Sheets, Keep notes, Slides, Forms, Meetings, Emails with a single click."
  },
  "kpffhggoghnmcbofgjdccdgflkodakkj": {
   "name": "readReddit, Readable text posts on reddit",
@@ -3790,11 +3796,11 @@
  },
  "gaemghpifaannmkkpingmblbjibfigmb": {
   "name": "MyEssayWriter: AI Writing Assistant, Paraphraser, and Content Detector",
-  "users": 237,
+  "users": 235,
   "ratings": 21,
   "rating": 4.6,
   "category": "Tools",
-  "fetched": "2026-11-19",
+  "fetched": "2026-11-28",
   "desc": "Generate essays, detect AI content, and paraphrase smarter with this all-in-one writing assistant!"
  },
  "jcnfkjjanbdfabigknbedgkfjkljhbdn": {
@@ -3820,15 +3826,16 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Find semantically related Reddit discussions from any post."
  },
  "ncdpnmgmadfdaampfpajbponomfccieh": {
   "name": "AI Visibility Checker",
-  "users": 3,
+  "users": 5,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
+  "fetched": "2026-11-28",
   "desc": "AI readiness checker for the page you have open. Find technical barriers to AI search and get recommendations."
  },
  "nodnlpecbohjikeljkdcmkpagokdhike": {
@@ -3841,20 +3848,20 @@
  },
  "keggbgohcnoednbnadpceifejcfgghpp": {
   "name": "Prism – AI Website Audit & Inspector",
-  "users": 28,
+  "users": 36,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-20",
+  "fetched": "2026-11-28",
   "desc": "Audit accessibility, SEO, UX, performance and security. Inspect elements, extract design tokens and get AI-powered fixes."
  },
  "jpeibdgbdmjkiomdimhlfahicpmalefo": {
   "name": "Indexability and LLM readability checker",
-  "users": 52,
+  "users": 57,
   "ratings": 10,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-11-20",
+  "fetched": "2026-11-28",
   "desc": "One click: can Google crawl and index this page, and how well can LLMs read it? Verdict, LLM score and a copy-ready report."
  },
  "bhffjofpifphiefoilpgeooccgcdampm": {
@@ -3877,19 +3884,19 @@
  },
  "nhnklpmacmdgkajkfkfojdjfnhabkdii": {
   "name": "SEO Scanner",
-  "users": 527,
+  "users": 539,
   "ratings": 7,
   "rating": 4.4,
   "category": "Developer Tools",
-  "fetched": "2026-11-20"
+  "fetched": "2026-11-28"
  },
  "joghhmillegffhdickcggppidiheckgl": {
   "name": "ThreadMine - Comment & Market Research Scraper",
-  "users": 74,
+  "users": 78,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
+  "fetched": "2026-11-28",
   "desc": "Export public discussion threads and comments into clean CSV, JSON, and LLM-ready research data."
  },
  "icodamibmdjlmjklomcgpdidfmcdbpee": {
@@ -3902,12 +3909,11 @@
  },
  "olojnljecagonhmcdffmmglfdkjhlclj": {
   "name": "Geodit — Generative Engine Optimization Checker",
-  "users": 3,
+  "users": 0,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "Checks verifiable on-page facts that help AI engines access and understand your page."
+  "fetched": "2026-11-28"
  },
  "dobnelanjomanaocpgnilpailjcogfbi": {
   "name": "Check Page SEO | On-Page SEO Checker",
@@ -3924,8 +3930,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "A 23-step GEO checklist for improving technical access, entity clarity, citation-ready content, and AI visibility measurement."
+  "fetched": "2026-11-28"
  },
  "kihpekapchagbloaihlngmibbagoaefd": {
   "name": "AEO GEO SEO Inspector",
@@ -3938,39 +3943,35 @@
  },
  "gojpceecidcihnceohabpajddgjleaak": {
   "name": "AI Search Engine Optimization Checklist",
-  "users": 39,
+  "users": 43,
   "ratings": 0,
   "rating": null,
   "category": "Education",
-  "fetched": "2026-11-20",
-  "desc": "Master AI search engine optimization and rank faster. Learn how to optimize for AI search engines with this powerful checklist"
+  "fetched": "2026-11-28"
  },
  "mlekchanjjcfofiailbiikcmiadjlihf": {
   "name": "GEO Analyzer — Generative Engine Optimization",
-  "users": 42,
+  "users": 40,
   "ratings": 4,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "Evaluate how AI search agents can retrieve, and cite your webpage. Shift from SEO to information density optimization."
+  "fetched": "2026-11-28"
  },
  "foiagcgiioemhiplimbjigkcadipihkc": {
   "name": "AEO Insight - AI Engine Optimization",
-  "users": 8,
+  "users": 7,
   "ratings": 2,
   "rating": 3,
   "category": "Developer Tools",
-  "fetched": "2026-11-20",
-  "desc": "Diagnose AEO health, uncover competitor gaps, and generate instant AI-ready schema rewrites for ChatGPT & Perplexity."
+  "fetched": "2026-11-28"
  },
  "laiblfcnkladijadmobehlggbcabkibd": {
   "name": "AI GEO Score Checker: Generative Engine Optimization Audit Tool",
-  "users": 11,
+  "users": 15,
   "ratings": 1,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "Analyze your content's visibility in AI search. Get a free GEO score for multilingual sites and LLM-driven discovery."
+  "fetched": "2026-11-28"
  },
  "jgikcdimpmdoofakjbggakjhbpidjbeo": {
   "name": "Folder Manager for Google Docs, Sheets & Slides",
@@ -3983,12 +3984,11 @@
  },
  "ihkakaeigoickmeikiliahhgfcmnlema": {
   "name": "Reddit Thread → LLM",
-  "users": 82,
+  "users": 86,
   "ratings": 3,
   "rating": 4.7,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "Export the current Reddit post and its full comment tree as clean Markdown, ready to paste into an LLM."
+  "fetched": "2026-11-28"
  },
  "medmnaolpcggfcaibpgccpfecgbbhnfj": {
   "name": "Manual Web Scraper CSV",
@@ -4227,7 +4227,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Social Networking",
-  "fetched": "2026-11-25"
+  "fetched": "2026-11-25",
+  "desc": "Turn rough thoughts into standout posts. AI comments and posts in your voice that grow your Facebook. Bring your own AI key."
  },
  "pfdemlpmcgaabgdldjfklmaeieaamaap": {
   "name": "SEO Analyzer: One-Click Website Audit",
@@ -4300,7 +4301,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Extracts search results data from Google, Yandex and websites"
  },
  "jkielobghfpaijeeeidloapanldmkakd": {
   "name": "ChatVault: Folders, Prompts & PDF Export for ChatGPT, Claude & Perplexity",
@@ -4308,7 +4310,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Organize ChatGPT, Claude, Gemini, Perplexity & DeepSeek chats into folders, bookmark AI answers, insert prompts & export PDFs."
  },
  "nfijchmapfphajphbbmlegmdkpbpdnbo": {
   "name": "Detailed SEO & AI Engine - Waqas Mehmood",
@@ -4324,6 +4327,24 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "Export Reddit comments to TXT format with one click"
+ },
+ "eihdkpfjcdegaahajjcindohhialmlod": {
+  "name": "Subharvest: Reddit Research & Comment Scraper",
+  "users": 5,
+  "ratings": 0,
+  "rating": null,
+  "category": "Workflow & Planning",
+  "fetched": "2026-11-28",
+  "desc": "Scrape Reddit threads, find recurring themes, preserve context, and export source-linked evidence locally—free without an account."
+ },
+ "hdnmjdjfmgjocdfdjeeibhiemicokfij": {
+  "name": "Infrasity AEO/GEO Analyzer",
+  "users": 6,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-11-28"
  }
 }
