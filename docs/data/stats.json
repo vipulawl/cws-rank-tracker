@@ -877,7 +877,8 @@
   "ratings": 612,
   "rating": 3.2,
   "category": "Developer Tools",
-  "fetched": "2026-11-25"
+  "fetched": "2026-11-25",
+  "desc": "Instant SEO analysis and website reviews for SEO, mobile, usability and social media. The freshest data when and where you want it."
  },
  "ljkhgacfcnhpfafpcdpaadgklajibdak": {
   "name": "SEO Checker Tool - Get Free SEO Audit Analysis",
@@ -909,10 +910,10 @@
  "mckhfjhhbicindkcdhoihebhpenlhmfo": {
   "name": "SEO/GEO/AI Source Extractor",
   "users": 14,
-  "ratings": 9,
-  "rating": 5,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-17"
+  "fetched": "2026-11-29"
  },
  "kooccoiafkapkbcfknpdmeolaiinigpa": {
   "name": "GEO Inspector — Recherche IA (Google)",
@@ -1185,7 +1186,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "The Eye into AI Readiness. We help you see how AI perceives your digital presence. 100% local analysis."
  },
  "idkdnjinmoheapbfcfjhohklpbfbhmfo": {
   "name": "AuditLamp: SEO & AI audit in one click",
@@ -1265,11 +1267,11 @@
  },
  "jlnnngeanidljfbdnillepobbiljhgmp": {
   "name": "Naklov SEO Audit — On-Page, Technical & AI Crawler Check",
-  "users": 62,
-  "ratings": 4,
-  "rating": 5,
+  "users": 63,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-17"
+  "fetched": "2026-11-29"
  },
  "efgemipiccaljhahdacjbbkcemelojlj": {
   "name": "FanoutFox: AI Answer & GEO Inspector",
@@ -1472,7 +1474,8 @@
   "ratings": 602,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-11-26"
+  "fetched": "2026-11-26",
+  "desc": "Check your website on technical, seo content and popularity aspects."
  },
  "hoklmmgfnpapgjgcpechhaamimifchmp": {
   "name": "Similarweb - Website Traffic, AI Traffic & SEO Checker",
@@ -3114,7 +3117,8 @@
   "ratings": 1,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-26"
+  "fetched": "2026-11-26",
+  "desc": "Save, organize, and instantly insert prompts into ChatGPT, Claude, Gemini, Mistral, and Perplexity. Use /shortcuts for quick access."
  },
  "fkdmcmcfifcfliohhcocpmnoiimcijdl": {
   "name": "Awesome Prompts: Prompt Manager for ChatGPT, Claude, Gemini & Perplexity",
@@ -3171,21 +3175,19 @@
  },
  "kolgipeddailiembeomkpgbdcbmligch": {
   "name": "Simple SEO Analysis Tool",
-  "users": 194,
-  "ratings": 3,
-  "rating": 5,
+  "users": 189,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-17",
-  "desc": "Easy-to-use extension for quick SEO analysis. Check metadata, headings, links, manipulate REGEX, and export results to CSV."
+  "fetched": "2026-11-29"
  },
  "glpgjgfaemocfambkffmmjpgeglamann": {
   "name": "Website SEO Analyzer – Comprehensive SEO Analysis Tool",
-  "users": 132,
-  "ratings": 1,
-  "rating": 5,
+  "users": 136,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-17",
-  "desc": "The Website SEO Analyzer is powerful chrome extension for audit website on-page SEO, analytics code, social url & repeated phrases."
+  "fetched": "2026-11-29"
  },
  "jmmpfgccpogmkamlcljfhjedggnodohn": {
   "name": "Open with Google Docs",
@@ -3840,11 +3842,11 @@
  },
  "nodnlpecbohjikeljkdcmkpagokdhike": {
   "name": "Lumi GEO – AI SEO & AI Search Visibility Checker",
-  "users": 19,
-  "ratings": 3,
-  "rating": 5,
+  "users": 22,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-20"
+  "fetched": "2026-11-29"
  },
  "keggbgohcnoednbnadpceifejcfgghpp": {
   "name": "Prism – AI Website Audit & Inspector",
@@ -3875,12 +3877,11 @@
  },
  "nnponfbgcdabilfcofkjbggkokjhgpbg": {
   "name": "SPE TRACE — AI Brand Intelligence",
-  "users": 12,
+  "users": 13,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "See how AI understands your website — and why it may prefer your competitors. One click. 100% local, zero tracking."
+  "fetched": "2026-11-29"
  },
  "nhnklpmacmdgkajkfkfojdjfnhabkdii": {
   "name": "SEO Scanner",
@@ -4018,27 +4019,27 @@
  },
  "eddibchfjpehgekmlcjdgajpbjmgeace": {
   "name": "Extension SEO NOIISE",
-  "users": 524,
-  "ratings": 14,
-  "rating": 5,
+  "users": 512,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-21"
+  "fetched": "2026-11-29"
  },
  "edofdmagoenlofkchbnclldojhjmhoda": {
   "name": "SEO & GEO Helper by Farbentour",
-  "users": 22,
+  "users": 23,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-21"
+  "fetched": "2026-11-29"
  },
  "gkkhpjiicjfoblocffiigpbbphbbojom": {
   "name": "a14y (Agent Readability)",
-  "users": 59,
+  "users": 58,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-21",
+  "fetched": "2026-11-29",
   "desc": "Score how well any website is readable by AI agents like ChatGPT, Claude, Copilot, and Cursor."
  },
  "gdiehgedkajfceipdgjebiijaplaeddl": {
@@ -4051,12 +4052,11 @@
  },
  "okojjmbkkbdgjdoojmhjfmhoigkenace": {
   "name": "SEO Checker by Sekhlo",
-  "users": 1000,
-  "ratings": 14,
-  "rating": 4.7,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-21",
-  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
+  "fetched": "2026-11-29"
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4068,29 +4068,27 @@
  },
  "eoaanleoocpcjnappnbkgcklfddaihhp": {
   "name": "Reddit Comment Search",
+  "users": 2,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-11-29"
+ },
+ "nogopabibhapbfcnlfeandndkalcjkik": {
+  "name": "Comments Exporter",
   "users": null,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-21",
-  "desc": "Use Reddit Comment Search to find comments and posts by exact words, subreddit, user and date, hide bots and export results to CSV."
- },
- "nogopabibhapbfcnlfeandndkalcjkik": {
-  "name": "Comments Exporter",
-  "users": 5000,
-  "ratings": 30,
-  "rating": 4.7,
-  "category": "Tools",
-  "fetched": "2026-11-21"
+  "fetched": "2026-11-29"
  },
  "cjfnjomdphkfpgojobdpfjokdkmegagi": {
   "name": "Listing Scraper: Export Marketplace Items to CSV/Excel",
-  "users": 356,
-  "ratings": 1,
-  "rating": 5,
+  "users": 351,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-21",
-  "desc": "Export marketplace listings to CSV/Excel in seconds. No coding needed. All processing happens locally."
+  "fetched": "2026-11-29"
  },
  "ffcbhipkjioeiejkpeagiiadmckhoffl": {
   "name": "V-Thrift Scraper: Export Listings, Sellers, Reviews & More",
@@ -4345,6 +4343,15 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Real-time browser extension auditing websites for AI and GEO readiness."
+ },
+ "jhjdgidelbpfpcmekocnblmdjccfhkaa": {
+  "name": "Reddit Thread Exporter by Valtaris",
+  "users": 29,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-11-29"
  }
 }
