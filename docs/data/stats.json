@@ -860,7 +860,8 @@
   "ratings": 13,
   "rating": 4.8,
   "category": "Tools",
-  "fetched": "2026-11-25"
+  "fetched": "2026-11-25",
+  "desc": "Free SEO audit of any page: score /100, on-page checker, GEO and E-E-A-T signals, keywords, internal linking, competitors."
  },
  "hlhggdicoaicidijkijbgbpjhnbhnjal": {
   "name": "SEOWiser — SEO & AI Visibility Analyzer",
@@ -917,11 +918,11 @@
  },
  "kooccoiafkapkbcfknpdmeolaiinigpa": {
   "name": "GEO Inspector — Recherche IA (Google)",
-  "users": 13,
+  "users": 12,
   "ratings": 1,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-11-17"
+  "fetched": "2026-11-30"
  },
  "cnooidbfijmlelofbifefdbieieegnga": {
   "name": "LoudPixel — Free SEO, GEO & AEO Audit + Fix PRD",
@@ -3778,7 +3779,8 @@
   "ratings": 7,
   "rating": 4.4,
   "category": "Accessibility",
-  "fetched": "2026-11-26"
+  "fetched": "2026-11-26",
+  "desc": "Takes any text post and reformats it to a pleasant to read format."
  },
  "cjdnpofpilepklmoghcjaahebghjpfpk": {
   "name": "Reddit Posts for Websites",
@@ -3786,7 +3788,8 @@
   "ratings": 1,
   "rating": 1,
   "category": "News & Weather",
-  "fetched": "2026-11-26"
+  "fetched": "2026-11-26",
+  "desc": "When visiting a website, see if the URL has ever been posted on Reddit. Made by Agency Enterprise."
  },
  "gamgjpbikmeajffnfligjfoaimbnndji": {
   "name": "QuotedBy: GEO & AI Visibility Tracker for ChatGPT, Gemini & Perplexity",
@@ -3914,7 +3917,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Checks verifiable on-page facts that help AI engines access and understand your page."
  },
  "dobnelanjomanaocpgnilpailjcogfbi": {
   "name": "Check Page SEO | On-Page SEO Checker",
@@ -3931,7 +3935,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "A 23-step GEO checklist for improving technical access, entity clarity, citation-ready content, and AI visibility measurement."
  },
  "kihpekapchagbloaihlngmibbagoaefd": {
   "name": "AEO GEO SEO Inspector",
@@ -3948,7 +3953,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Education",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Master AI search engine optimization and rank faster. Learn how to optimize for AI search engines with this powerful checklist"
  },
  "mlekchanjjcfofiailbiikcmiadjlihf": {
   "name": "GEO Analyzer — Generative Engine Optimization",
@@ -3956,7 +3962,8 @@
   "ratings": 4,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Evaluate how AI search agents can retrieve, and cite your webpage. Shift from SEO to information density optimization."
  },
  "foiagcgiioemhiplimbjigkcadipihkc": {
   "name": "AEO Insight - AI Engine Optimization",
@@ -3964,7 +3971,8 @@
   "ratings": 2,
   "rating": 3,
   "category": "Developer Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Diagnose AEO health, uncover competitor gaps, and generate instant AI-ready schema rewrites for ChatGPT & Perplexity."
  },
  "laiblfcnkladijadmobehlggbcabkibd": {
   "name": "AI GEO Score Checker: Generative Engine Optimization Audit Tool",
@@ -3972,7 +3980,8 @@
   "ratings": 1,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-28"
+  "fetched": "2026-11-28",
+  "desc": "Analyze your content's visibility in AI search. Get a free GEO score for multilingual sites and LLM-driven discovery."
  },
  "jgikcdimpmdoofakjbggakjhbpidjbeo": {
   "name": "Folder Manager for Google Docs, Sheets & Slides",
@@ -4056,7 +4065,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-29"
+  "fetched": "2026-11-29",
+  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4072,7 +4082,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-29"
+  "fetched": "2026-11-29",
+  "desc": "Use Reddit Comment Search to find comments and posts by exact words, subreddit, user and date, hide bots and export results to CSV."
  },
  "nogopabibhapbfcnlfeandndkalcjkik": {
   "name": "Comments Exporter",
@@ -4080,7 +4091,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-29"
+  "fetched": "2026-11-29",
+  "desc": "Easily extract and export comments from Instagram posts with one click."
  },
  "cjfnjomdphkfpgojobdpfjokdkmegagi": {
   "name": "Listing Scraper: Export Marketplace Items to CSV/Excel",
@@ -4088,7 +4100,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-29"
+  "fetched": "2026-11-29",
+  "desc": "Export marketplace listings to CSV/Excel in seconds. No coding needed. All processing happens locally."
  },
  "ffcbhipkjioeiejkpeagiiadmckhoffl": {
   "name": "V-Thrift Scraper: Export Listings, Sellers, Reviews & More",
@@ -4108,11 +4121,11 @@
  },
  "gggbpphhnmmdbcadgeaaidmnjncmcbca": {
   "name": "AI SEO Audit & SEO Inspector – AI Visibility Check",
-  "users": 16,
+  "users": 12,
   "ratings": 3,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-11-22",
+  "fetched": "2026-11-30",
   "desc": "AI SEO checker for any page: meta, headings, schema, hreflang and sitemaps, plus an AI visibility audit of its site."
  },
  "elalpifhkopbcobekhiaglgkpfogojcn": {
@@ -4126,12 +4139,11 @@
  },
  "nhgjbajgfmnpgodnmikmobfogdodbdgn": {
   "name": "Threadcrate for Reddit: Export Threads, Comments & Subreddits",
-  "users": 0,
+  "users": 12,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-22",
-  "desc": "Save Reddit threads, subreddits past the 1000-post limit, profiles and searches as CSV, JSON and Markdown. Free and open source."
+  "fetched": "2026-11-30"
  },
  "lbcpionhfmakbodlmiaffgjdcgelhlcn": {
   "name": "A-Wholesale Scraper: Export Products, Suppliers, Reviews & More",
@@ -4250,7 +4262,8 @@
   "ratings": 6,
   "rating": 5,
   "category": "News & Weather",
-  "fetched": "2026-11-26"
+  "fetched": "2026-11-26",
+  "desc": "Finds Reddit posts for URLs you visit"
  },
  "aaakambggljckoecfknkffdccamldccf": {
   "name": "Omni PageCheck — SEO & GEO Audit",
@@ -4353,5 +4366,22 @@
   "rating": null,
   "category": "Tools",
   "fetched": "2026-11-29"
+ },
+ "oibkijfhejabebnhbbmemjajnbebklhm": {
+  "name": "Estimate Auditor by Auto AI Services",
+  "users": 152,
+  "ratings": 3,
+  "rating": 5,
+  "category": "Workflow & Planning",
+  "fetched": "2026-11-30",
+  "desc": "Find missed R&Is, blends and not-included ops on CCC ONE and Mitchell collision estimates, then add back only the lines you approve."
+ },
+ "jjapjfjhbdfpplaohgablfgcphgfdlpf": {
+  "name": "Datazoin Engage: AI Comments, DMs & Posts for LinkedIn",
+  "users": 35,
+  "ratings": 2,
+  "rating": 5,
+  "category": "Social Networking",
+  "fetched": "2026-11-30"
  }
 }
