@@ -249,7 +249,7 @@
   "rating": 4.6,
   "category": "Tools",
   "fetched": "2026-12-03",
-  "desc": "See keyword volumes, difficulty, and trends in Google results. Track AI query fanouts across ChatGPT, Perplexity, Gemini & Claude."
+  "desc": "Keyword volumes and trends in Google. Track AI fanouts across ChatGPT, Perplexity, Gemini & Claude. Sync ChatGPT Business Hub."
  },
  "hibekmnkhfhcackknkfikaeidhfoohpl": {
   "name": "AI SEO Pro",
@@ -1158,11 +1158,10 @@
  "ihdobppgelceaoeojmhpmbnaljhhmhlc": {
   "name": "Spoof Geolocation",
   "users": 200000,
-  "ratings": 72,
+  "ratings": 73,
   "rating": 4.2,
   "category": "Developer Tools",
-  "fetched": "2026-11-25",
-  "desc": "Rewrites the browser's geolocation coordinates (latitude and longitude) to custom values."
+  "fetched": "2026-12-06"
  },
  "lnfocejphloipmkjkaijmcgclkhkigof": {
   "name": "QuickSEO — SEO Checker & AI Visibility Audit Tool",
@@ -1178,7 +1177,7 @@
   "ratings": 2,
   "rating": 5,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-17"
+  "fetched": "2026-12-06"
  },
  "klikobpiafcccffdjcopegicnmhbopdb": {
   "name": "Multiscal AI Audit",
@@ -1278,8 +1277,7 @@
   "ratings": 31,
   "rating": 4.9,
   "category": "Developer Tools",
-  "fetched": "2026-11-25",
-  "desc": "See how ChatGPT picks and cites its sources: fan-out, citations, brand mentions, the runner-up ledger. Your own session only."
+  "fetched": "2026-12-06"
  },
  "pikobfabafpnghdneenpgogijcbipkfb": {
   "name": "GEO Analyzer",
@@ -1288,7 +1286,7 @@
   "rating": null,
   "category": "Developer Tools",
   "fetched": "2026-11-27",
-  "desc": "JSON-LD 구조화 데이터 + GEO(Generative Engine Optimization) 분석기. Google Rich Results & AI 검색엔진 최적화."
+  "desc": "JSON-LD Structured Data + GEO (Generative Engine Optimization) Analyzer. Google Rich Results & AI Search Engine Optimization."
  },
  "hbmbikcoflijkhhgnmobapkjpndbdepg": {
   "name": "SEO & AEO Health Check",
@@ -1456,7 +1454,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-06",
   "desc": "Export Reddit comments to CSV, JSON, or Google Docs. Send to ChatGPT/Claude for AI analysis with one click."
  },
  "dagohlmlhagincbfilmkadjgmdnkjinl": {
@@ -1482,7 +1480,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Instant website analysis, AI traffic insights, and SEO metrics at your fingertips."
  },
  "knedhblahbcfbdelhblenebocdpmhmcc": {
   "name": "RankKW – Etsy SEO, Keyword & Product Research",
@@ -1852,7 +1851,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "SEO Health Checker audits on-page SEO in one click. Check meta tags, headings, links, schema, images, keyword density and SEO health"
  },
  "dbnglnnbljaecjccjdigofnpfpjmefcg": {
   "name": "OnPage SEO Analyzer",
@@ -2418,7 +2418,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Scrape every comment on any Instagram post: username, text, likes and timestamp, exported to Excel, CSV or JSON."
  },
  "ikhgaepfjohjkiofcfepblfnodgboijp": {
   "name": "YouTube Comment Scraper: TubeHarvest",
@@ -2542,7 +2543,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Web data extraction tool with an easy point-and-click interface for modern web"
  },
  "bhgobenflkkhfcgkikejaaejenoddcmo": {
   "name": "Scrape Similar",
@@ -2583,7 +2585,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Instant Data Scraper extracts data from web pages and exports it as Excel or CSV files"
  },
  "nalfbkpbaiicpchegjkkebpogfdmliba": {
   "name": "Click and Scrape",
@@ -2860,43 +2863,43 @@
  },
  "endljcppflpjdhdpjidgelopcmmbbdbh": {
   "name": "Geolocation Spoofing. Fake Location for Google Maps & Search by GTrack",
-  "users": 0,
-  "ratings": 0,
-  "rating": null,
+  "users": 10000,
+  "ratings": 30,
+  "rating": 4.7,
   "category": "Developer Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-06"
  },
  "dgdbdodafgaeifgajaajohkjjgobcgje": {
   "name": "GeoSpoof: Spoof Geolocation & Timezone",
-  "users": 0,
-  "ratings": 0,
-  "rating": null,
+  "users": 10000,
+  "ratings": 33,
+  "rating": 4.5,
   "category": "Privacy & Security",
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-06"
  },
  "jlbdnalnhlklpghiofhdbjhkggiepgem": {
   "name": "Geometry Dash Lite Game",
-  "users": 0,
-  "ratings": 0,
-  "rating": null,
+  "users": 100000,
+  "ratings": 117,
+  "rating": 3.9,
   "category": "Games",
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-06"
  },
  "ciajnfanflofkddjdanppgnlpkkdclln": {
   "name": "Geotrack Email Tracking with Geolocation",
-  "users": 0,
-  "ratings": 0,
-  "rating": null,
+  "users": 10000,
+  "ratings": 94,
+  "rating": 4.2,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-06"
  },
  "lfncinhjhjgebfnnblppmbmkgjgifhdf": {
   "name": "IP Address & Geolocation",
-  "users": 0,
-  "ratings": 0,
-  "rating": null,
+  "users": 10000,
+  "ratings": 44,
+  "rating": 4,
   "category": "Developer Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-06"
  },
  "jlalnhjkfiogoeonamcnngdndjbneina": {
   "name": "AI Toolbox: Folders, Prompts, Advanced Search & Export for AI Chats",
@@ -3108,8 +3111,7 @@
   "ratings": 1,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-26",
-  "desc": "Save, organize, and instantly insert prompts into ChatGPT, Claude, Gemini, Mistral, and Perplexity. Use /shortcuts for quick access."
+  "fetched": "2026-12-06"
  },
  "fkdmcmcfifcfliohhcocpmnoiimcijdl": {
   "name": "Awesome Prompts: Prompt Manager for ChatGPT, Claude, Gemini & Perplexity",
@@ -3225,7 +3227,8 @@
   "ratings": 81,
   "rating": 4.1,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-03"
+  "fetched": "2026-12-03",
+  "desc": "1 click to create new Google Docs."
  },
  "bldgenmjegcnjebiongilahhcjldgmlm": {
   "name": "Google Docs Quick Create",
@@ -3442,7 +3445,8 @@
   "ratings": 6,
   "rating": 3.8,
   "category": "Tools",
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-04",
+  "desc": "Threads Scraper: Collect following lists, user details & search data from Threads. Export to CSV, JSON, XLSX instantly."
  },
  "dgmlaagkkammabndpinijldigpgnhkip": {
   "name": "Y-Videos Scraper: Export Channels, Playlists, Comments & More",
@@ -3468,7 +3472,8 @@
   "ratings": 14,
   "rating": 4,
   "category": "Tools",
-  "fetched": "2026-12-03"
+  "fetched": "2026-12-03",
+  "desc": "Instagram Scraper: Extract Instagram comments, stories, followers & more. Export to CSV, JSON, XLSX with ease."
  },
  "fgknakhoebmapgknmhmgnkfjckbdkcnm": {
   "name": "Crunchbase Scraper: Export Crunchbase search",
@@ -3521,7 +3526,8 @@
   "ratings": 8,
   "rating": 4.9,
   "category": "Tools",
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-04",
+  "desc": "Instantly summarize any Reddit thread, subreddit, or search result and chat with AI to dig deeper"
  },
  "kamnakncpfpgjoimaonmcnmiaankkgmg": {
   "name": "Reddit Thread Intelligence",
@@ -3632,11 +3638,10 @@
  "claajpcgaehlepegbiibddifpnlokckb": {
   "name": "Pre-AI Search - Remove AI from Google",
   "users": 10000,
-  "ratings": 61,
+  "ratings": 62,
   "rating": 4.2,
   "category": "Tools",
-  "fetched": "2026-11-25",
-  "desc": "Remove AI Overviews and filter Google for pre-AI content."
+  "fetched": "2026-12-06"
  },
  "clfjpihcilcibmeeemjmelifpiifigah": {
   "name": "RExporter - Export Reddit Comments to CSV & Excel",
@@ -3741,7 +3746,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Free audit of the site in your tab: Lighthouse scores, SEO, AI readability, top fixes and a comparison with countries we scanned."
  },
  "pclikachjdgaabokjaffogihmhcllhek": {
   "name": "SEO Auditor",
@@ -3749,16 +3755,16 @@
   "ratings": 1,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-04",
+  "desc": "SEO Auditor is a SEO analyzer & checker app. Audits title, meta tags, accessibility, robots.txt, sitemap inclusion & indexability."
  },
  "cmieehnbepanbodfemngddghfbdijebf": {
   "name": "Google Docs Quick Write",
-  "users": 121,
+  "users": 134,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27",
-  "desc": "This Chrome extension helps you to open new Google Docs, Sheets, Keep notes, Slides, Forms, Meetings, Emails with a single click."
+  "fetched": "2026-12-06"
  },
  "kpffhggoghnmcbofgjdccdgflkodakkj": {
   "name": "readReddit, Readable text posts on reddit",
@@ -3820,11 +3826,11 @@
  },
  "ncdpnmgmadfdaampfpajbponomfccieh": {
   "name": "AI Visibility Checker",
-  "users": 5,
+  "users": 7,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-06",
   "desc": "AI readiness checker for the page you have open. Find technical barriers to AI search and get recommendations."
  },
  "nodnlpecbohjikeljkdcmkpagokdhike": {
@@ -3837,20 +3843,20 @@
  },
  "keggbgohcnoednbnadpceifejcfgghpp": {
   "name": "Prism – AI Website Audit & Inspector",
-  "users": 36,
+  "users": 38,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-06",
   "desc": "Audit accessibility, SEO, UX, performance and security. Inspect elements, extract design tokens and get AI-powered fixes."
  },
  "jpeibdgbdmjkiomdimhlfahicpmalefo": {
   "name": "Indexability and LLM readability checker",
-  "users": 57,
-  "ratings": 10,
+  "users": 65,
+  "ratings": 11,
   "rating": 5,
   "category": "Developer Tools",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-06",
   "desc": "One click: can Google crawl and index this page, and how well can LLMs read it? Verdict, LLM score and a copy-ready report."
  },
  "bhffjofpifphiefoilpgeooccgcdampm": {
@@ -3881,11 +3887,11 @@
  },
  "joghhmillegffhdickcggppidiheckgl": {
   "name": "ThreadMine - Comment & Market Research Scraper",
-  "users": 78,
+  "users": 89,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-06",
   "desc": "Export public discussion threads and comments into clean CSV, JSON, and LLM-ready research data."
  },
  "icodamibmdjlmjklomcgpdidfmcdbpee": {
@@ -3979,12 +3985,11 @@
  },
  "ihkakaeigoickmeikiliahhgfcmnlema": {
   "name": "Reddit Thread → LLM",
-  "users": 86,
+  "users": 103,
   "ratings": 3,
   "rating": 4.7,
   "category": "Tools",
-  "fetched": "2026-11-28",
-  "desc": "Export the current Reddit post and its full comment tree as clean Markdown, ready to paste into an LLM."
+  "fetched": "2026-12-06"
  },
  "medmnaolpcggfcaibpgccpfecgbbhnfj": {
   "name": "Manual Web Scraper CSV",
@@ -4222,7 +4227,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Social Networking",
-  "fetched": "2026-12-03"
+  "fetched": "2026-12-03",
+  "desc": "Turn rough thoughts into standout posts. AI comments and posts in your voice that grow your Facebook. Bring your own AI key."
  },
  "pfdemlpmcgaabgdldjfklmaeieaamaap": {
   "name": "SEO Analyzer: One-Click Website Audit",
@@ -4297,16 +4303,16 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Extracts search results data from Google, Yandex and websites"
  },
  "jkielobghfpaijeeeidloapanldmkakd": {
   "name": "ChatVault: Folders, Prompts & PDF Export for ChatGPT, Claude & Perplexity",
-  "users": 4,
-  "ratings": 0,
-  "rating": null,
+  "users": 7,
+  "ratings": 2,
+  "rating": 5,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-27",
-  "desc": "Organize ChatGPT, Claude, Gemini, Perplexity & DeepSeek chats into folders, bookmark AI answers, insert prompts & export PDFs."
+  "fetched": "2026-12-06"
  },
  "nfijchmapfphajphbbmlegmdkpbpdnbo": {
   "name": "Detailed SEO & AI Engine - Waqas Mehmood",
@@ -4322,25 +4328,25 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Export Reddit comments to TXT format with one click"
  },
  "eihdkpfjcdegaahajjcindohhialmlod": {
   "name": "Subharvest: Reddit Research & Comment Scraper",
-  "users": 5,
+  "users": 9,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-06",
   "desc": "Scrape Reddit threads, find recurring themes, preserve context, and export source-linked evidence locally—free without an account."
  },
  "hdnmjdjfmgjocdfdjeeibhiemicokfij": {
   "name": "Infrasity AEO/GEO Analyzer",
-  "users": 6,
+  "users": 8,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-28",
-  "desc": "Real-time browser extension auditing websites for AI and GEO readiness."
+  "fetched": "2026-12-06"
  },
  "jhjdgidelbpfpcmekocnblmdjccfhkaa": {
   "name": "Reddit Thread Exporter by Valtaris",
@@ -4591,7 +4597,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Check if ChatGPT, Perplexity & Google AI know your brand. By Ekamoira."
  },
  "faoilnlkccdjdkpljainiiimmijofmpd": {
   "name": "DuckDuckGo No-AI Search",
@@ -4623,7 +4630,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Easily view and analyze essential meta tags on any webpage, including titles, descriptions, social media tags, and more."
  },
  "oiakpdllemgjfokbifijbhgkicojnnpp": {
   "name": "Google Docs Tab Collapser",
@@ -4664,5 +4672,14 @@
   "rating": null,
   "category": "Tools",
   "fetched": "2026-12-05"
+ },
+ "iokahbjkngpadmbkpebldpmbcgfphlmf": {
+  "name": "Reddit Posts & Comments Exporter",
+  "users": 29,
+  "ratings": 0,
+  "rating": null,
+  "category": "Social Networking",
+  "fetched": "2026-12-06",
+  "desc": "One-click bulk scrape Reddit posts and post comments, extract and export to Excel/CSV/JSON for market research & AI analysis."
  }
 }

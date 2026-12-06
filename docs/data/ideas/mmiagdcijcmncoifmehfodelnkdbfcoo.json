@@ -1,26 +1,26 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "market": "US",
  "ideas": [
   {
    "phrase": "ai search",
-   "extensions": 29,
-   "weight": 60.26,
+   "extensions": 26,
+   "weight": 56.62,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
      "bfaijiabgmdblmhbnangkgiboefomdfj",
-     "fjjkihnjlinkjpfeooipegebcakeocef",
+     "claajpcgaehlepegbiibddifpnlokckb",
+     "mcdiacckfmgdocmnlmhklhkkgapllllo",
      "concnmjiafnmilakbhbomhfmgdmpgcgc",
+     "kchaponcodemjigejilffhfchecpgdpf",
+     "fjjkihnjlinkjpfeooipegebcakeocef",
      "pkdmfoabhnkpkcacnmgilaeghiggdbgf",
      "padcpabfckdbahodkfkincpaaeinejik",
      "cehogifnhjgccoinociimejiccaejnpn",
-     "fhplnehgjpmohhldfnjhibanpbiedofi",
-     "kghobfgbkfpncoigopdgmfiibpjplkoh",
-     "faoilnlkccdjdkpljainiiimmijofmpd",
-     "cphfmdllmpidlnockhipnmlboainodcb"
+     "pmbmfhhbllfiifceolpogjoagoiollkc"
     ],
     "your_rank": null
    }
@@ -28,9 +28,9 @@
   {
    "phrase": "seo checker",
    "extensions": 16,
-   "weight": 44.03,
+   "weight": 45.03,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -51,9 +51,9 @@
   {
    "phrase": "aeo geo",
    "extensions": 21,
-   "weight": 43.98,
+   "weight": 44.96,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -74,9 +74,9 @@
   {
    "phrase": "seo aeo",
    "extensions": 21,
-   "weight": 42.83,
+   "weight": 43.33,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -96,10 +96,10 @@
   },
   {
    "phrase": "on-page seo",
-   "extensions": 11,
-   "weight": 37.51,
+   "extensions": 10,
+   "weight": 34.01,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -109,32 +109,55 @@
      "mhojlnjhellbccabnfnlgebjnopdmdph",
      "dggmapjanngfjjakfgeoegfmgpmcamfh",
      "nljcdkjpjnhlilgepggmmagnmebhadnk",
+     "bgaflefjafighppoeekpddhepkjpohlf",
      "dhplnknnchhpcoeikdjhlcjfbhmgphma",
      "dbnglnnbljaecjccjdigofnpfpjmefcg",
-     "cnhgacpobmplammjbgckcbeggaljmdfo",
-     "npnhelfdhpnmbkpjcahmjmafnpneneke"
+     "cnhgacpobmplammjbgckcbeggaljmdfo"
     ],
     "your_rank": null
    }
   },
   {
-   "phrase": "seo audit",
-   "extensions": 15,
-   "weight": 31.51,
+   "phrase": "geo audit",
+   "extensions": 16,
+   "weight": 28.82,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
+    "market": "US",
+    "scanned": 50,
+    "top": [
+     "nblbceehggefmhkioijdbppdboimoicg",
+     "mmiagdcijcmncoifmehfodelnkdbfcoo",
+     "bbgmbofeglplaaamnfgmiejbeacokfbn",
+     "lbnlokippcnpafcjbglcmaehkkiokcei",
+     "fiaifciaeodokchkkgjndmmjpelkcbpb",
+     "iaehnkikdaojjffhpaknfnfdggdepjdl",
+     "ldgndehfafnmmjfjhpnfppaecgliggeg",
+     "nhommoahpjgkbkhphkbfbbfaieafbjpj",
+     "lnpkabecobcgijkkccjahggchhlcjeia",
+     "kndoaclncpgnigicgdbdbllnaadbalff"
+    ],
+    "your_rank": 2
+   }
+  },
+  {
+   "phrase": "seo audit",
+   "extensions": 12,
+   "weight": 28.13,
+   "tested": {
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
      "deknpinnpnjceljenoaoelhnhobkfcef",
      "ljkhgacfcnhpfafpcdpaadgklajibdak",
+     "bgaflefjafighppoeekpddhepkjpohlf",
+     "nblbceehggefmhkioijdbppdboimoicg",
      "plapfpdidbiggnbbalgenioachaaomdp",
+     "pclikachjdgaabokjaffogihmhcllhek",
      "nljcdkjpjnhlilgepggmmagnmebhadnk",
      "hfaogcocddbcafkdeemcdphdjhllfmof",
      "fkohhhbagonaphljihlmmchcjiegnfdo",
-     "bkgpmdgdehhncelfaajelmnbmlefmnim",
-     "hbpjmhilkbaaiipjopfnbiffeebcfpgf",
-     "opkpdbjpglbphegdnccigcmifdgfakop",
      "eneohehdbadflaenpfheabnaikhdkkfa"
     ],
     "your_rank": null
@@ -142,10 +165,10 @@
   },
   {
    "phrase": "seo aeo geo",
-   "extensions": 13,
-   "weight": 28.47,
+   "extensions": 12,
+   "weight": 27.47,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -158,63 +181,17 @@
      "pimhmeagnhepckniikojblilglbjngal",
      "gioaennlbdoddfnacdkplbkdndehabbd",
      "bcnpcnhekmlhbppnkcdjnnilgiaeicep",
-     "hkeelbkmlchogkllemeggnjodgpmimjl"
+     "hnncphmffhilfkjehbknjchjfpbnfhon"
     ],
     "your_rank": 3
    }
   },
   {
-   "phrase": "visibility checker",
-   "extensions": 14,
-   "weight": 27.82,
-   "tested": {
-    "date": "2026-12-05",
-    "market": "US",
-    "scanned": 50,
-    "top": [
-     "jbjngahjjdgonbeinjlepfamjdmdcbcc",
-     "iekkdpnpomfbldpebhnfjhmpmhgcfjag",
-     "lnpkabecobcgijkkccjahggchhlcjeia",
-     "dhmllfokhiffoggdichaahclbkkajpod",
-     "iocgffdhacfnefdlhlgcbdmlfnkkfjbo",
-     "odoinifgddodmhpoieglnhkokjbgfjad",
-     "klpaeembfajibicbhfdcpaaefakmepca",
-     "ghncemmcjjkkjopechnfhmdigpejklip",
-     "eiaecemflancfppjhlbgmebdlfddfdag",
-     "kckodalljfgoonlfdldckeipagknkbbn"
-    ],
-    "your_rank": null
-   }
-  },
-  {
-   "phrase": "geo audit",
-   "extensions": 15,
-   "weight": 26.59,
-   "tested": {
-    "date": "2026-12-05",
-    "market": "US",
-    "scanned": 50,
-    "top": [
-     "mmiagdcijcmncoifmehfodelnkdbfcoo",
-     "bbgmbofeglplaaamnfgmiejbeacokfbn",
-     "lbnlokippcnpafcjbglcmaehkkiokcei",
-     "fiaifciaeodokchkkgjndmmjpelkcbpb",
-     "iaehnkikdaojjffhpaknfnfdggdepjdl",
-     "ldgndehfafnmmjfjhpnfppaecgliggeg",
-     "nhommoahpjgkbkhphkbfbbfaieafbjpj",
-     "lnpkabecobcgijkkccjahggchhlcjeia",
-     "kndoaclncpgnigicgdbdbllnaadbalff",
-     "aaakambggljckoecfknkffdccamldccf"
-    ],
-    "your_rank": 1
-   }
-  },
-  {
    "phrase": "meta tags",
-   "extensions": 10,
-   "weight": 26.25,
+   "extensions": 9,
+   "weight": 25.25,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -234,14 +211,15 @@
   },
   {
    "phrase": "seo geo",
-   "extensions": 11,
-   "weight": 19.84,
+   "extensions": 12,
+   "weight": 21.84,
    "tested": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
      "hjnhkojlmnmnfnajhcdlihimhaaimigi",
+     "nblbceehggefmhkioijdbppdboimoicg",
      "hfacnjbjlibdljaocclackojneegkbgh",
      "bjjhdfofkppcajpiheekikagfhhcnhml",
      "khaempjoofaoicpajnkggmabpldhbdek",
@@ -249,47 +227,17 @@
      "mmiagdcijcmncoifmehfodelnkdbfcoo",
      "gioaennlbdoddfnacdkplbkdndehabbd",
      "phnblopjnmhgdolmdeehklicckcbegom",
-     "fhjfafmclkkligpnfmdehiklekgnkkdm",
-     "ldgndehfafnmmjfjhpnfppaecgliggeg"
-    ],
-    "your_rank": 6
-   }
-  },
-  {
-   "phrase": "geo checker",
-   "extensions": 8,
-   "weight": 18.67,
-   "tested": {
-    "date": "2026-12-05",
-    "market": "US",
-    "scanned": 50,
-    "top": [
-     "ldeicpgfgebmokkcbpoclggdimfoadff",
-     "hfacnjbjlibdljaocclackojneegkbgh",
-     "mmiagdcijcmncoifmehfodelnkdbfcoo",
-     "kndoaclncpgnigicgdbdbllnaadbalff",
-     "phnblopjnmhgdolmdeehklicckcbegom",
-     "edonofkflcbkihifkjalafnkabjpaamd",
-     "ldgndehfafnmmjfjhpnfppaecgliggeg",
-     "bjjhdfofkppcajpiheekikagfhhcnhml",
-     "gdpedaampdolponjlndmpiknenkjkpmi",
      "fhjfafmclkkligpnfmdehiklekgnkkdm"
     ],
-    "your_rank": 3
+    "your_rank": 7
    }
-  },
-  {
-   "phrase": "seo analyzer",
-   "extensions": 6,
-   "weight": 18.51,
-   "tested": null
   },
   {
    "phrase": "chatgpt perplexity",
-   "extensions": 11,
-   "weight": 18.45,
+   "extensions": 10,
+   "weight": 21.22,
    "tested": {
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -298,78 +246,42 @@
      "kkmjccgohiiikgbmalbhkihklhddigkn",
      "flkebkiofojicogddingbdmcmkpbplcd",
      "fkdmcmcfifcfliohhcocpmnoiimcijdl",
-     "iinhdoboeeojoagbiegcdbkphoklegle",
      "jkielobghfpaijeeeidloapanldmkakd",
-     "pccmckkknfoejainpplfjndlomhbedkh",
+     "iinhdoboeeojoagbiegcdbkphoklegle",
      "kkigojimlgomdjfjpnhaphpnhlicmpfe",
+     "iicgbopdlbbodahjajoomfndkeapafin",
      "naclcfdeibgphnojjpigfhgmnbinnjgd"
     ],
     "your_rank": null
    }
   },
   {
-   "phrase": "ai visibility checker",
-   "extensions": 10,
-   "weight": 17.27,
-   "tested": null
-  },
-  {
-   "phrase": "llms.txt",
-   "extensions": 11,
-   "weight": 16.34,
-   "tested": null
-  },
-  {
-   "phrase": "audit meta",
-   "extensions": 6,
-   "weight": 16.26,
-   "tested": null
-  },
-  {
-   "phrase": "audit meta tags",
-   "extensions": 6,
-   "weight": 16.26,
-   "tested": null
-  },
-  {
-   "phrase": "seo analysis",
-   "extensions": 4,
-   "weight": 16.22,
+   "phrase": "visibility checker",
+   "extensions": 9,
+   "weight": 20.65,
    "tested": {
-    "date": "2026-12-03",
+    "date": "2026-12-06",
     "market": "US",
     "scanned": 50,
     "top": [
-     "nljcdkjpjnhlilgepggmmagnmebhadnk",
-     "akdgnmcogleenhbclghghlkkdndkjdjc",
-     "ljkhgacfcnhpfafpcdpaadgklajibdak",
-     "lefbdkondfcnlfplglcnjjncgdficmhc",
-     "glpgjgfaemocfambkffmmjpgeglamann",
-     "kolgipeddailiembeomkpgbdcbmligch",
-     "loeablglhbnehkeoeebemilfeelpcoma",
-     "aklhdocmgpelkhpokopkcepgofimmooc",
-     "gnndagpbnededcmcgkooncejememefhf",
-     "pfdemlpmcgaabgdldjfklmaeieaamaap"
+     "jbjngahjjdgonbeinjlepfamjdmdcbcc",
+     "iekkdpnpomfbldpebhnfjhmpmhgcfjag",
+     "lnpkabecobcgijkkccjahggchhlcjeia",
+     "dhmllfokhiffoggdichaahclbkkajpod",
+     "iocgffdhacfnefdlhlgcbdmlfnkkfjbo",
+     "ncdpnmgmadfdaampfpajbponomfccieh",
+     "odoinifgddodmhpoieglnhkokjbgfjad",
+     "lnbjnpkmkghnoejimimllknppicpjkfb",
+     "klpaeembfajibicbhfdcpaaefakmepca",
+     "ghncemmcjjkkjopechnfhmdigpejklip"
     ],
     "your_rank": null
    }
   },
   {
-   "phrase": "geo aeo",
-   "extensions": 11,
-   "weight": 15.88,
-   "tested": null
-  },
-  {
-   "phrase": "search visibility",
-   "extensions": 8,
-   "weight": 15.8,
-   "tested": null
-  },
-  {
    "phrase": "aeo geo audit",
-   "extensions": 9,
-   "weight": 15.7,
+   "extensions": 12,
+   "weight": 20.55,
    "tested": {
     "date": "2026-11-23",
     "market": "US",
@@ -390,15 +302,32 @@
    }
   },
   {
-   "phrase": "daily seo",
-   "extensions": 4,
-   "weight": 14.9,
-   "tested": null
+   "phrase": "seo analysis",
+   "extensions": 5,
+   "weight": 20,
+   "tested": {
+    "date": "2026-12-03",
+    "market": "US",
+    "scanned": 50,
+    "top": [
+     "nljcdkjpjnhlilgepggmmagnmebhadnk",
+     "akdgnmcogleenhbclghghlkkdndkjdjc",
+     "ljkhgacfcnhpfafpcdpaadgklajibdak",
+     "lefbdkondfcnlfplglcnjjncgdficmhc",
+     "glpgjgfaemocfambkffmmjpgeglamann",
+     "kolgipeddailiembeomkpgbdcbmligch",
+     "loeablglhbnehkeoeebemilfeelpcoma",
+     "aklhdocmgpelkhpokopkcepgofimmooc",
+     "gnndagpbnededcmcgkooncejememefhf",
+     "pfdemlpmcgaabgdldjfklmaeieaamaap"
+    ],
+    "your_rank": null
+   }
   },
   {
    "phrase": "engine optimization",
-   "extensions": 8,
-   "weight": 14.84,
+   "extensions": 10,
+   "weight": 19.77,
    "tested": {
     "date": "2026-12-01",
     "market": "US",
@@ -419,9 +348,68 @@
    }
   },
   {
-   "phrase": "audit ai",
-   "extensions": 8,
-   "weight": 14.35,
+   "phrase": "geo aeo",
+   "extensions": 13,
+   "weight": 19.38,
+   "tested": null
+  },
+  {
+   "phrase": "llms.txt",
+   "extensions": 11,
+   "weight": 17.69,
+   "tested": null
+  },
+  {
+   "phrase": "geo checker",
+   "extensions": 7,
+   "weight": 17.67,
+   "tested": {
+    "date": "2026-12-05",
+    "market": "US",
+    "scanned": 50,
+    "top": [
+     "ldeicpgfgebmokkcbpoclggdimfoadff",
+     "hfacnjbjlibdljaocclackojneegkbgh",
+     "mmiagdcijcmncoifmehfodelnkdbfcoo",
+     "kndoaclncpgnigicgdbdbllnaadbalff",
+     "phnblopjnmhgdolmdeehklicckcbegom",
+     "edonofkflcbkihifkjalafnkabjpaamd",
+     "ldgndehfafnmmjfjhpnfppaecgliggeg",
+     "bjjhdfofkppcajpiheekikagfhhcnhml",
+     "gdpedaampdolponjlndmpiknenkjkpmi",
+     "fhjfafmclkkligpnfmdehiklekgnkkdm"
+    ],
+    "your_rank": 3
+   }
+  },
+  {
+   "phrase": "structured data",
+   "extensions": 6,
+   "weight": 15.65,
+   "tested": null
+  },
+  {
+   "phrase": "search engine",
+   "extensions": 5,
+   "weight": 15.54,
+   "tested": null
+  },
+  {
+   "phrase": "audit meta",
+   "extensions": 5,
+   "weight": 15.26,
+   "tested": null
+  },
+  {
+   "phrase": "audit meta tags",
+   "extensions": 5,
+   "weight": 15.26,
+   "tested": null
+  },
+  {
+   "phrase": "seo analyzer",
+   "extensions": 5,
+   "weight": 14.51,
    "tested": null
   },
   {
@@ -431,9 +419,15 @@
    "tested": null
   },
   {
-   "phrase": "ai seo aeo",
-   "extensions": 6,
-   "weight": 13.18,
+   "phrase": "audit ai",
+   "extensions": 7,
+   "weight": 13.85,
+   "tested": null
+  },
+  {
+   "phrase": "visibility audit",
+   "extensions": 7,
+   "weight": 13.44,
    "tested": null
   },
   {
@@ -443,51 +437,51 @@
    "tested": null
   },
   {
-   "phrase": "ai search visibility",
-   "extensions": 7,
-   "weight": 12.79,
+   "phrase": "readability checker",
+   "extensions": 8,
+   "weight": 12.63,
+   "tested": null
+  },
+  {
+   "phrase": "ai seo aeo",
+   "extensions": 5,
+   "weight": 12.18,
+   "tested": null
+  },
+  {
+   "phrase": "ai visibility checker",
+   "extensions": 6,
+   "weight": 11.86,
+   "tested": null
+  },
+  {
+   "phrase": "generative engine",
+   "extensions": 6,
+   "weight": 11.7,
+   "tested": null
+  },
+  {
+   "phrase": "generative engine optimization",
+   "extensions": 6,
+   "weight": 11.7,
    "tested": null
   },
   {
    "phrase": "aeo geo checker",
-   "extensions": 5,
-   "weight": 12.66,
-   "tested": null
-  },
-  {
-   "phrase": "readability checker",
-   "extensions": 8,
-   "weight": 12.58,
-   "tested": null
-  },
-  {
-   "phrase": "visibility score",
-   "extensions": 8,
-   "weight": 12.31,
-   "tested": null
-  },
-  {
-   "phrase": "structured data",
    "extensions": 4,
-   "weight": 11.79,
+   "weight": 11.66,
    "tested": null
   },
   {
-   "phrase": "visibility audit",
-   "extensions": 7,
-   "weight": 11.52,
+   "phrase": "seo meta",
+   "extensions": 3,
+   "weight": 11.5,
    "tested": null
   },
   {
    "phrase": "ai content",
-   "extensions": 6,
-   "weight": 11.47,
-   "tested": null
-  },
-  {
-   "phrase": "geo analyzer",
    "extensions": 5,
-   "weight": 10.86,
+   "weight": 11.09,
    "tested": null
   },
   {
@@ -497,9 +491,21 @@
    "tested": null
   },
   {
-   "phrase": "search engine",
-   "extensions": 3,
-   "weight": 10.61,
+   "phrase": "seo ai",
+   "extensions": 6,
+   "weight": 10.49,
+   "tested": null
+  },
+  {
+   "phrase": "ai visibility audit",
+   "extensions": 6,
+   "weight": 10.43,
+   "tested": null
+  },
+  {
+   "phrase": "geo analyzer",
+   "extensions": 4,
+   "weight": 10.37,
    "tested": null
   },
   {
@@ -507,50 +513,33 @@
    "extensions": 3,
    "weight": 10.31,
    "tested": null
-  },
-  {
-   "phrase": "seo ai",
-   "extensions": 6,
-   "weight": 10.21,
-   "tested": null
   }
  ],
  "store_suggestions": {
   "aeo": [
-   "RankSEO - AEO & GEO Expert",
-   "SEO AI Assistant: SEO Checker, AEO & GEO Audit",
-   "SAGE - AI SEO, AEO & GEO Engine",
-   "Fitch AEO Check — AI Search Readiness",
-   "SiteScore — SEO, AEO & GEO Analyzer",
-   "CrawlHunt SEO & AEO Audit",
-   "AEO Intelligence Extractor",
-   "AI Smart Genius : AEO + GEO Analytics Tracker",
-   "AEO Quick Check — AI search visibility",
-   "AI SEO AEO Optimizer"
+   "Wombat - Gaming Wallet for Ethereum & EOS",
+   "Tool EOP",
+   "FPT AI EOS",
+   "Công cụ đặt hàng của eorder",
+   "EOFLOW — browser VPN",
+   "Eofent Capture: Screenshot & Screen Recorder, Video & PDF Editor, AI Notes",
+   "Eolink APIKit Plugin",
+   "eology site metrics",
+   "eOffice (MFU) อัตโนมัติ",
+   "EODHD Ticker Prices Stock Crypto Market FOREX"
   ],
-  "ai visibility": [
-   "AI Visibility Checker & SEO Analyser · CMO Works · Free",
-   "fatrank: SEO rank checker + AI visibility",
-   "AI Content Visibility Checker, powered by Adobe Brand Visibility",
-   "RankingsFactor: AI SEO & Search Visibility",
-   "SEOLOK: SEO Tools, SEO Checker & AI Visibility",
-   "AIclicks - AI Search Visibility Tool",
-   "Yolando AI Visibility Score (GEO)",
-   "AI Search Visibility Agent – ChatGPT SEO (GEO/AEO)",
-   "Meikai AI Visibility Checker",
-   "AEO Quick Check — AI search visibility"
-  ],
+  "ai visibility": [],
   "ai seo": [
+   "Open SEO Stats(Formerly: PageRank Status)",
    "Writesonic - SEO Keywords & AI Search Insights",
+   "SEO Search Simulator by Nightwatch",
    "Similarweb - Website Traffic, AI Traffic & SEO Checker",
-   "ProfilePro - AI SEO Tool for Google Business Profile SEO",
-   "AI Visibility Checker & SEO Analyser · CMO Works · Free",
-   "fatrank: SEO rank checker + AI visibility",
-   "seotools.pro SEO Audit & AI Tools",
-   "AI SEO Assistant",
-   "RankingsFactor: AI SEO & Search Visibility",
-   "SEOLOK: SEO Tools, SEO Checker & AI Visibility",
-   "AI SEO & GEO Site Audit"
+   "SEOquake: On-Page SEO Checker",
+   "SEO META in 1 CLICK",
+   "Checkbot: SEO, Web Speed & Security Tester 🚀",
+   "Ubersuggest - SEO and Keyword Discovery",
+   "Analysis SEO & Website Checker - PR-CY",
+   "RankKW – Etsy SEO, Keyword & Product Research"
   ],
   "seo": [
    "Wombat - Gaming Wallet for Ethereum & EOS",
@@ -565,18 +554,29 @@
    "EODHD Ticker Prices Stock Crypto Market FOREX"
   ],
   "geo": [
-   "Wombat - Gaming Wallet for Ethereum & EOS",
-   "Tool EOP",
-   "FPT AI EOS",
-   "Công cụ đặt hàng của eorder",
-   "EOFLOW — browser VPN",
-   "Eofent Capture: Screenshot & Screen Recorder, Video & PDF Editor, AI Notes",
-   "Eolink APIKit Plugin",
-   "eology site metrics",
-   "eOffice (MFU) อัตโนมัติ",
-   "EODHD Ticker Prices Stock Crypto Market FOREX"
+   "GeoProxy - Free Proxy",
+   "Geotrack Email Tracking with Geolocation",
+   "RankSEO - AEO & GEO Expert",
+   "Geometry Dash Lite Game",
+   "Spoof Geolocation",
+   "FanoutFox: AI Answer & GEO Inspector",
+   "Geolocation Spoofing. Fake Location for Google Maps & Search by GTrack",
+   "GeoSpoof: Spoof Geolocation & Timezone",
+   "IP Address & Geolocation",
+   "Sorank SEO & GEO Audit - Search Console & Speed Insight"
   ],
-  "aeo audit": [],
+  "aeo audit": [
+   "SEO AI Assistant: SEO Checker, AEO & GEO Audit",
+   "CrawlHunt SEO & AEO Audit",
+   "AEO & GEO Checker + SEO Audit - AI Search Visibility",
+   "AEO Audit Pro",
+   "Rankify: SEO, GEO & AEO Page Auditor",
+   "AI Rank Inspector – SEO, AEO & GEO Audit",
+   "SEO & AEO Audit by Omnibound",
+   "SEO Checker • AI SEO, AEO & GEO Audit",
+   "AI Readiness Checker: Schema Markup, AEO & GEO Audit",
+   "AEO & SEO Linter - Full SEO, GEO & AEO Audit"
+  ],
   "ai audit": [],
   "ai readability": [
    "Temso AI LLM Readability Checker",
@@ -585,6 +585,9 @@
    "LumenRank — AI Search Readability Diagnosis",
    "Siteiz: AI Readability Checker"
   ],
-  "free aeo audit": []
+  "free aeo audit": [
+   "GeoScore: Free GEO, AEO & llms.txt Audit (AI SEO Checker)",
+   "LoudPixel — Free SEO, GEO & AEO Audit + Fix PRD"
+  ]
  }
 }
