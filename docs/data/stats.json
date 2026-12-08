@@ -1286,8 +1286,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-27",
-  "desc": "JSON-LD Structured Data + GEO (Generative Engine Optimization) Analyzer. Google Rich Results & AI Search Engine Optimization."
+  "fetched": "2026-12-08"
  },
  "hbmbikcoflijkhhgnmobapkjpndbdepg": {
   "name": "SEO & AEO Health Check",
@@ -1472,7 +1471,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Check your website on technical, seo content and popularity aspects."
  },
  "hoklmmgfnpapgjgcpechhaamimifchmp": {
   "name": "Similarweb - Website Traffic, AI Traffic & SEO Checker",
@@ -2988,7 +2988,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "One-click on-page SEO audit: metadata, headings, hreflang, schema, social tags, images and links."
  },
  "fkohhhbagonaphljihlmmchcjiegnfdo": {
   "name": "PitchSEO - SEO Audit Report Generator & White Label SEO Audit Tool",
@@ -3113,7 +3114,8 @@
   "ratings": 1,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-06",
+  "desc": "Save, organize, and instantly insert prompts into ChatGPT, Claude, Gemini, Mistral, and Perplexity. Use /shortcuts for quick access."
  },
  "fkdmcmcfifcfliohhcocpmnoiimcijdl": {
   "name": "Awesome Prompts: Prompt Manager for ChatGPT, Claude, Gemini & Perplexity",
@@ -3175,7 +3177,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Easy-to-use extension for quick SEO analysis. Check metadata, headings, links, manipulate REGEX, and export results to CSV."
  },
  "glpgjgfaemocfambkffmmjpgeglamann": {
   "name": "Website SEO Analyzer – Comprehensive SEO Analysis Tool",
@@ -3183,7 +3186,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "The Website SEO Analyzer is powerful chrome extension for audit website on-page SEO, analytics code, social url & repeated phrases."
  },
  "jmmpfgccpogmkamlcljfhjedggnodohn": {
   "name": "Open with Google Docs",
@@ -3765,7 +3769,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-06",
+  "desc": "This Chrome extension helps you to open new Google Docs, Sheets, Keep notes, Slides, Forms, Meetings, Emails with a single click."
  },
  "kpffhggoghnmcbofgjdccdgflkodakkj": {
   "name": "readReddit, Readable text posts on reddit",
@@ -3990,7 +3995,8 @@
   "ratings": 3,
   "rating": 4.7,
   "category": "Tools",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-06",
+  "desc": "Export the current Reddit post and its full comment tree as clean Markdown, ready to paste into an LLM."
  },
  "medmnaolpcggfcaibpgccpfecgbbhnfj": {
   "name": "Manual Web Scraper CSV",
@@ -4019,11 +4025,11 @@
  },
  "eddibchfjpehgekmlcjdgajpbjmgeace": {
   "name": "Extension SEO NOIISE",
-  "users": 512,
+  "users": 536,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-29"
+  "fetched": "2026-12-08"
  },
  "edofdmagoenlofkchbnclldojhjmhoda": {
   "name": "SEO & GEO Helper by Farbentour",
@@ -4055,7 +4061,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4071,7 +4078,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Use Reddit Comment Search to find comments and posts by exact words, subreddit, user and date, hide bots and export results to CSV."
  },
  "nogopabibhapbfcnlfeandndkalcjkik": {
   "name": "Comments Exporter",
@@ -4079,8 +4087,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-29",
-  "desc": "Easily extract and export comments from Instagram posts with one click."
+  "fetched": "2026-12-08"
  },
  "cjfnjomdphkfpgojobdpfjokdkmegagi": {
   "name": "Listing Scraper: Export Marketplace Items to CSV/Excel",
@@ -4088,7 +4095,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Export marketplace listings to CSV/Excel in seconds. No coding needed. All processing happens locally."
  },
  "ffcbhipkjioeiejkpeagiiadmckhoffl": {
   "name": "V-Thrift Scraper: Export Listings, Sellers, Reviews & More",
@@ -4108,11 +4116,11 @@
  },
  "gggbpphhnmmdbcadgeaaidmnjncmcbca": {
   "name": "AI SEO Audit & SEO Inspector – AI Visibility Check",
-  "users": 12,
-  "ratings": 3,
-  "rating": 5,
+  "users": 11,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-08",
   "desc": "AI SEO checker for any page: meta, headings, schema, hreflang and sitemaps, plus an AI visibility audit of its site."
  },
  "elalpifhkopbcobekhiaglgkpfogojcn": {
@@ -4126,12 +4134,11 @@
  },
  "nhgjbajgfmnpgodnmikmobfogdodbdgn": {
   "name": "Threadcrate for Reddit: Export Threads, Comments & Subreddits",
-  "users": 12,
+  "users": 34,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-30",
-  "desc": "Save Reddit threads, subreddits past the 1000-post limit, profiles and searches as CSV, JSON and Markdown. Free and open source."
+  "fetched": "2026-12-08"
  },
  "lbcpionhfmakbodlmiaffgjdcgelhlcn": {
   "name": "A-Wholesale Scraper: Export Products, Suppliers, Reviews & More",
@@ -4624,7 +4631,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Free AI visibility check for any page. See if ChatGPT, Perplexity & Google AI can crawl, read and cite it. 0–100 score + top fixes."
  },
  "khaldfhndhofnepnapboiobnljkfipck": {
   "name": "Meta Tag Analyzer - Genelify",
@@ -4704,5 +4712,21 @@
   "rating": null,
   "category": "Workflow & Planning",
   "fetched": "2026-12-07"
+ },
+ "gglakldnncaidfodbmpaodhdknnlkjbb": {
+  "name": "Google Search - Geolocation & Language Change",
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-08"
+ },
+ "pgpceehniobkmpffegbmpcbopkfogcci": {
+  "name": "Google Docs Quick Create",
+  "users": 657,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-08"
  }
 }
