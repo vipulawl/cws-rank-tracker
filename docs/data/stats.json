@@ -1166,11 +1166,11 @@
  },
  "lnfocejphloipmkjkaijmcgclkhkigof": {
   "name": "QuickSEO — SEO Checker & AI Visibility Audit Tool",
-  "users": 358,
+  "users": 352,
   "ratings": 2,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-09"
  },
  "khohhpbfaomebldagmafncodgijmmbpc": {
   "name": "SEO Scanner Pro AI – Page SEO Analyzer & Audit",
@@ -2227,12 +2227,11 @@
  },
  "dpajdgienkfblebmemcndfobcelfmdcl": {
   "name": "CSV to JSON - Free CSV Converter",
-  "users": 46,
+  "users": 48,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-01",
-  "desc": "Transform CSV to JSON easily with our CSV converter. Streamline data integration and analysis effortlessly!"
+  "fetched": "2026-12-09"
  },
  "dcoegfodcnjofhjfbhegcgjgapeichlf": {
   "name": "101 Export History/Bookmarks to JSON/CSV*/XLS*",
@@ -2561,7 +2560,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "A free web scraper for instant results. Scrape any website with one click. No coding required."
  },
  "aopgicojoddojlhodfdkmcbfjgainpff": {
   "name": "Scrape Sopify",
@@ -2823,11 +2823,11 @@
  },
  "bighchjkhmbkekohphegfjchbjhglcon": {
   "name": "SEOwer Pro: SEO, GEO & AI Auditor",
-  "users": 28,
+  "users": 27,
   "ratings": 2,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-26"
+  "fetched": "2026-12-09"
  },
  "polapbpcbdlnangnoecepjiaijoklipl": {
   "name": "AI SEO & GEO Readiness Checker by 2UA",
@@ -3222,8 +3222,7 @@
   "ratings": 16,
   "rating": 2.1,
   "category": "Workflow & Planning",
-  "fetched": "2026-11-17",
-  "desc": "YouTube - Easy data extraction tools of Videos, Comments"
+  "fetched": "2026-12-09"
  },
  "ehheehdbnpeaedppgmcidomodlfggjkg": {
   "name": "1 Click Google Docs",
@@ -3778,7 +3777,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Accessibility",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Takes any text post and reformats it to a pleasant to read format."
  },
  "cjdnpofpilepklmoghcjaahebghjpfpk": {
   "name": "Reddit Posts for Websites",
@@ -3786,7 +3786,8 @@
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "When visiting a website, see if the URL has ever been posted on Reddit. Made by Agency Enterprise."
  },
  "gamgjpbikmeajffnfligjfoaimbnndji": {
   "name": "QuotedBy: GEO & AI Visibility Tracker for ChatGPT, Gemini & Perplexity",
@@ -4045,7 +4046,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-07",
+  "desc": "Score how well any website is readable by AI agents like ChatGPT, Claude, Copilot, and Cursor."
  },
  "gdiehgedkajfceipdgjebiijaplaeddl": {
   "name": "RisetPilot — AI Research & Academic Writing Assistant",
@@ -4138,7 +4140,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-08",
+  "desc": "Save Reddit threads, subreddits past the 1000-post limit, profiles and searches as CSV, JSON and Markdown. Free and open source."
  },
  "lbcpionhfmakbodlmiaffgjdcgelhlcn": {
   "name": "A-Wholesale Scraper: Export Products, Suppliers, Reviews & More",
@@ -4240,8 +4243,7 @@
   "ratings": 56,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-11-26",
-  "desc": "Quickly access your website's SEO metrics. Analyze titles, tags, links, headings, and more for a complete overview."
+  "fetched": "2026-12-09"
  },
  "mjfhomkmmhciphccefohghbdhnghpinh": {
   "name": "AgentReady GEO Auditor",
@@ -4257,7 +4259,8 @@
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-05",
+  "desc": "Finds Reddit posts for URLs you visit"
  },
  "aaakambggljckoecfknkffdccamldccf": {
   "name": "Omni PageCheck — SEO & GEO Audit",
@@ -4408,11 +4411,11 @@
  },
  "opapkmiipgoifnobkljfckomflbedkkf": {
   "name": "CrawlHunt SEO & AEO Audit",
-  "users": 28,
+  "users": 29,
   "ratings": 8,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-09",
   "desc": "Audit SEO and AEO, check PageSpeed and review Search Console data in a side panel to improve visibility in search and AI search."
  },
  "epkodncaehhohnhaodkfcpjonabkegnj": {
@@ -4727,6 +4730,15 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-08",
+  "desc": "Instantly create Google Docs, Sheets, Slides, or Forms from your browser bar with one-click convenience."
+ },
+ "kfeikjioekokopelojmkphonaplofdoh": {
+  "name": "SEO Analiz Aracı",
+  "users": 28,
+  "ratings": 6,
+  "rating": 5,
+  "category": "Tools",
+  "fetched": "2026-12-09"
  }
 }
