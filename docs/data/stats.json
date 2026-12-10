@@ -505,11 +505,11 @@
  },
  "hnncefiapdhgepkopljcddpojicakdij": {
   "name": "SEO Audit, Schema & H-Tag Validator (Optimax AI)",
-  "users": 226,
-  "ratings": 8,
-  "rating": 5,
+  "users": 234,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-10",
   "desc": "Visualize H-tag structures, validate Schema JSON-LD, and fix Meta tags with local AI. A 100% private, all-in-one technical SEO audit"
  },
  "nmbdmhhbihficmgjnfnohnpkgpjkhfll": {
@@ -1170,7 +1170,8 @@
   "ratings": 2,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-12-09"
+  "fetched": "2026-12-09",
+  "desc": "On-page SEO analysis & GEO audit. Check AI visibility, E-E-A-T signals, schema, llms.txt & 30+ factors with plain-English fixes."
  },
  "khohhpbfaomebldagmafncodgijmmbpc": {
   "name": "SEO Scanner Pro AI – Page SEO Analyzer & Audit",
@@ -3983,12 +3984,11 @@
  },
  "jgikcdimpmdoofakjbggakjhbpidjbeo": {
   "name": "Folder Manager for Google Docs, Sheets & Slides",
-  "users": 1000,
-  "ratings": 17,
-  "rating": 4.6,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-01",
-  "desc": "Organize Google Docs, Sheets, and Slides with custom folders. Manage and sort your workspace effortlessly with a smart sidebar."
+  "fetched": "2026-12-10"
  },
  "ihkakaeigoickmeikiliahhgfcmnlema": {
   "name": "Reddit Thread → LLM",
@@ -4089,7 +4089,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-08",
+  "desc": "Easily extract and export comments from Instagram posts with one click."
  },
  "cjfnjomdphkfpgojobdpfjokdkmegagi": {
   "name": "Listing Scraper: Export Marketplace Items to CSV/Excel",
@@ -4243,7 +4244,8 @@
   "ratings": 56,
   "rating": 5,
   "category": "Tools",
-  "fetched": "2026-12-09"
+  "fetched": "2026-12-09",
+  "desc": "Quickly access your website's SEO metrics. Analyze titles, tags, links, headings, and more for a complete overview."
  },
  "mjfhomkmmhciphccefohghbdhnghpinh": {
   "name": "AgentReady GEO Auditor",
@@ -4740,5 +4742,110 @@
   "rating": 5,
   "category": "Tools",
   "fetched": "2026-12-09"
+ },
+ "baggkfedmnmfaeplfmapakacaddbpfom": {
+  "name": "AI resume checker",
+  "users": 83,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-10",
+  "desc": "Use AI Resume Checker for fast resume review AI and reliable ATS CV check in your browser. Scan your CV and get an ATS score."
+ },
+ "eeglmnjjddnkendejkecenjfggchjhol": {
+  "name": "LLMs.txt Generator",
+  "users": 87,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "hkfhiobimmpeimihkebmpmppjlkofjie": {
+  "name": "LLMsTxt Generator",
+  "users": 992,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-10"
+ },
+ "ppaknoehgmcpjhpjmbbclhmegelnpfim": {
+  "name": "LLMs.txt Checker and LLMs-full.txt Finder",
+  "users": 70,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "klcihkijejcgnaiinaehcjbggamippej": {
+  "name": "LLMs.txt Checker",
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "elcdpmdpgheofjmdjhaonbbjfdadibnm": {
+  "name": "Website to LLMs.txt Markdown",
+  "users": 35,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-10"
+ },
+ "kobabmaojpooanphhogepogipcnajcao": {
+  "name": "LLMs.txt Compliance Inspector",
+  "users": 21,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "fmbdkmgeiihkkdlbmdnmfidclollhjfm": {
+  "name": "llms.txt Generator & Checker",
+  "users": 9,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "picpaegbjfkmmhhojombcanapdepllfi": {
+  "name": "llms.txt generator",
+  "users": 30,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-10"
+ },
+ "ncibfpahigfckkbofgbhcpcmabgpeefe": {
+  "name": "LLMS.txt Checker Lite",
+  "users": 66,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "gjklajcjphhcapldghmfpkglipeidnjd": {
+  "name": "SEO Peeps : llms.txt Generator",
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-10"
+ },
+ "ekkcfgkmkbnpghcjmlhankdjmoaajgib": {
+  "name": "Free Comment & Post Scraper: Instagram, Threads, FB, LinkedIn, X, Reddit",
+  "users": 8,
+  "ratings": 0,
+  "rating": null,
+  "category": "Workflow & Planning",
+  "fetched": "2026-12-10"
+ },
+ "ehienpniohnamjikjlknbgkacdbdicck": {
+  "name": "Reddit Post and Comment Reader",
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-10"
  }
 }
