@@ -893,7 +893,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "AI SEO & Generative Engine Optimization (GEO) scanner for ChatGPT, Claude & Perplexity. Audit schema, robots.txt, llms.txt & fixes."
  },
  "plapfpdidbiggnbbalgenioachaaomdp": {
   "name": "SEO Audit Pro 5.1",
@@ -1103,11 +1104,11 @@
  },
  "lcgnkjdmhfjbimfhjflliopapnmflibo": {
   "name": "Sho SERP - Rank Tracker and GEO SERP Preview for Google",
-  "users": 380,
+  "users": 435,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05"
+  "fetched": "2026-12-14"
  },
  "hlehhpklobfmmhjfmblchpboihlcfkca": {
   "name": "SEO4AI - SEO & AI Visibility Audit",
@@ -1448,20 +1449,20 @@
  },
  "fkjpaldgjghidgiboillcfkkgecjcmcj": {
   "name": "Reddit Scraper",
-  "users": 14,
+  "users": 15,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-14",
   "desc": "Export Reddit comments to CSV, JSON, or Google Docs. Send to ChatGPT/Claude for AI analysis with one click."
  },
  "dagohlmlhagincbfilmkadjgmdnkjinl": {
   "name": "Checkbot: SEO, Web Speed & Security Tester 🚀",
-  "users": 70000,
-  "ratings": 955,
-  "rating": 4.9,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-26"
+  "fetched": "2026-12-14"
  },
  "loeablglhbnehkeoeebemilfeelpcoma": {
   "name": "Analysis SEO & Website Checker - PR-CY",
@@ -1478,16 +1479,15 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-05",
-  "desc": "Instant website analysis, AI traffic insights, and SEO metrics at your fingertips."
+  "fetched": "2026-12-14"
  },
  "knedhblahbcfbdelhblenebocdpmhmcc": {
   "name": "RankKW – Etsy SEO, Keyword & Product Research",
-  "users": 5000,
-  "ratings": 508,
-  "rating": 5,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Shopping",
-  "fetched": "2026-11-26"
+  "fetched": "2026-12-14"
  },
  "oeopbcgkkoapgobdbedcemjljbihmemj": {
   "name": "Checker Plus for Gmail™",
@@ -1849,7 +1849,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "SEO Health Checker audits on-page SEO in one click. Check meta tags, headings, links, schema, images, keyword density and SEO health"
  },
  "dbnglnnbljaecjccjdigofnpfpjmefcg": {
   "name": "OnPage SEO Analyzer",
@@ -2237,8 +2238,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-05",
-  "desc": "Allows to export Chrome history and bookmarks into JSON file, which can be converted to CSV/XLS/XLSX file at https://101editor.com"
+  "fetched": "2026-12-14"
  },
  "ejbofmhfeokakoppjaebnhkelpmpahal": {
   "name": "JSON to CSV",
@@ -2407,7 +2407,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-11"
+  "fetched": "2026-12-11",
+  "desc": "Extract Facebook post comments. Export in CSV, JSON, or Excel. Ideal for social media managers and researchers analyzing engagement"
  },
  "hibmbaejnfibgkcflmhkdokfdbgapbad": {
   "name": "Instagram Comment Scraper by Vertical Viral",
@@ -2415,7 +2416,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Scrape every comment on any Instagram post: username, text, likes and timestamp, exported to Excel, CSV or JSON."
  },
  "ikhgaepfjohjkiofcfepblfnodgboijp": {
   "name": "YouTube Comment Scraper: TubeHarvest",
@@ -2539,7 +2541,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Web data extraction tool with an easy point-and-click interface for modern web"
  },
  "bhgobenflkkhfcgkikejaaejenoddcmo": {
   "name": "Scrape Similar",
@@ -2555,7 +2558,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "A free web scraper for instant results. Scrape any website with one click. No coding required."
  },
  "aopgicojoddojlhodfdkmcbfjgainpff": {
   "name": "Scrape Sopify",
@@ -2580,7 +2584,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Instant Data Scraper extracts data from web pages and exports it as Excel or CSV files"
  },
  "nalfbkpbaiicpchegjkkebpogfdmliba": {
   "name": "Click and Scrape",
@@ -3305,7 +3310,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-12",
+  "desc": "Scraper extracts data from web pages into spreadsheets."
  },
  "iljlcicnmledkiggpimpohacbbahllmh": {
   "name": "Shop Scraper - Shopify Product to CSV/Excel",
@@ -3521,7 +3527,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Instantly summarize any Reddit thread, subreddit, or search result and chat with AI to dig deeper"
  },
  "kamnakncpfpgjoimaonmcnmiaankkgmg": {
   "name": "Reddit Thread Intelligence",
@@ -3630,12 +3637,11 @@
  },
  "claajpcgaehlepegbiibddifpnlokckb": {
   "name": "Pre-AI Search - Remove AI from Google",
-  "users": 10000,
-  "ratings": 62,
-  "rating": 4.2,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-06",
-  "desc": "Remove AI Overviews and filter Google for pre-AI content."
+  "fetched": "2026-12-14"
  },
  "clfjpihcilcibmeeemjmelifpiifigah": {
   "name": "RExporter - Export Reddit Comments to CSV & Excel",
@@ -3823,11 +3829,11 @@
  },
  "ncdpnmgmadfdaampfpajbponomfccieh": {
   "name": "AI Visibility Checker",
-  "users": 7,
+  "users": 8,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-14",
   "desc": "AI readiness checker for the page you have open. Find technical barriers to AI search and get recommendations."
  },
  "nodnlpecbohjikeljkdcmkpagokdhike": {
@@ -3849,11 +3855,11 @@
  },
  "jpeibdgbdmjkiomdimhlfahicpmalefo": {
   "name": "Indexability and LLM readability checker",
-  "users": 65,
-  "ratings": 11,
-  "rating": 5,
+  "users": 69,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-14",
   "desc": "One click: can Google crawl and index this page, and how well can LLMs read it? Verdict, LLM score and a copy-ready report."
  },
  "bhffjofpifphiefoilpgeooccgcdampm": {
@@ -3981,12 +3987,11 @@
  },
  "ihkakaeigoickmeikiliahhgfcmnlema": {
   "name": "Reddit Thread → LLM",
-  "users": 103,
-  "ratings": 3,
-  "rating": 4.7,
+  "users": 117,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-06",
-  "desc": "Export the current Reddit post and its full comment tree as clean Markdown, ready to paste into an LLM."
+  "fetched": "2026-12-14"
  },
  "medmnaolpcggfcaibpgccpfecgbbhnfj": {
   "name": "Manual Web Scraper CSV",
@@ -4319,7 +4324,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-27",
+  "desc": "All-in-one AI SEO, AEO, GEO & AI Overview extension with Local GBP Maps, Meta/Google Ads Spy, YouTube SEO & PDF Reports."
  },
  "bcjfpjjgpkcpocedlbjagmeljmedlgpj": {
   "name": "Reddit Comments Export",
@@ -4327,15 +4333,16 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Export Reddit comments to TXT format with one click"
  },
  "eihdkpfjcdegaahajjcindohhialmlod": {
   "name": "Subharvest: Reddit Research & Comment Scraper",
-  "users": 9,
+  "users": 8,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-14",
   "desc": "Scrape Reddit threads, find recurring themes, preserve context, and export source-linked evidence locally—free without an account."
  },
  "hdnmjdjfmgjocdfdjeeibhiemicokfij": {
@@ -4491,11 +4498,11 @@
  },
  "onclljlbefhpcjcmomgbendkkceodigh": {
   "name": "Reddit Thread Mailer",
-  "users": 0,
+  "users": 3,
   "ratings": 0,
   "rating": null,
   "category": "Social Networking",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-14"
  },
  "pbahkepakfplbhgojaeggjlhnhfddnci": {
   "name": "Reddit Thread Summarizer",
@@ -4683,11 +4690,11 @@
  },
  "iokahbjkngpadmbkpebldpmbcgfphlmf": {
   "name": "Reddit Posts & Comments Exporter",
-  "users": 29,
+  "users": 30,
   "ratings": 0,
   "rating": null,
   "category": "Social Networking",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-14",
   "desc": "One-click bulk scrape Reddit posts and post comments, extract and export to Excel/CSV/JSON for market research & AI analysis."
  },
  "ocdcdmgmmininmfflllfnakblabbjebo": {
@@ -4986,7 +4993,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-12",
+  "desc": "🎁 HOLIDAY GIFT: 100% Free Pro till Dec 31 for logged-in users! Capture & export any web table to Excel or CSV."
  },
  "edacjdlkheglepojhlkikicbocnmppke": {
   "name": "Table to CSV / Excel – Copy Any Web Table",
@@ -5020,7 +5028,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Convert CSV to Excel: Upload unlimited CSV files and download individually or as a ZIP archive. Fast CSV file to Excel!"
  },
  "mophoipniciajfpbdbnfooldciimkbfa": {
   "name": "CSV to Excel Converter - XLS, XLSX, JSON, PDF",
@@ -5028,6 +5037,15 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "Convert CSV files to Excel (XLSX, XLS), JSON, PDF & more. Free offline converter that works in your browser - no data upload needed."
+ },
+ "ljefellhkpfgephjmcmjlokfdcnjccen": {
+  "name": "Know Your Town: Geo Quiz on Google Maps",
+  "users": 4,
+  "ratings": 0,
+  "rating": null,
+  "category": "Education",
+  "fetched": "2026-12-14"
  }
 }
