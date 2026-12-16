@@ -894,7 +894,7 @@
   "rating": null,
   "category": "Developer Tools",
   "fetched": "2026-12-13",
-  "desc": "AI SEO & Generative Engine Optimization (GEO) scanner for ChatGPT, Claude & Perplexity. Audit schema, robots.txt, llms.txt & fixes."
+  "desc": "See what AI crawlers can read. Find the biggest issue, copy a fix, and recheck after deploying. Free, no sign-up."
  },
  "plapfpdidbiggnbbalgenioachaaomdp": {
   "name": "SEO Audit Pro 5.1",
@@ -1154,12 +1154,11 @@
  },
  "ihdobppgelceaoeojmhpmbnaljhhmhlc": {
   "name": "Spoof Geolocation",
-  "users": 200000,
-  "ratings": 73,
-  "rating": 4.2,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-06",
-  "desc": "Rewrites the browser's geolocation coordinates (latitude and longitude) to custom values."
+  "fetched": "2026-12-16"
  },
  "lnfocejphloipmkjkaijmcgclkhkigof": {
   "name": "QuickSEO — SEO Checker & AI Visibility Audit Tool",
@@ -1184,7 +1183,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-13",
+  "desc": "The Eye into AI Readiness. We help you see how AI perceives your digital presence. 100% local analysis."
  },
  "idkdnjinmoheapbfcfjhohklpbfbhmfo": {
   "name": "AuditLamp: SEO & AI audit in one click",
@@ -1272,11 +1272,11 @@
  },
  "efgemipiccaljhahdacjbbkcemelojlj": {
   "name": "FanoutFox: AI Answer & GEO Inspector",
-  "users": 3000,
-  "ratings": 31,
-  "rating": 4.9,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "pikobfabafpnghdneenpgogijcbipkfb": {
   "name": "GEO Analyzer",
@@ -2864,43 +2864,43 @@
  },
  "endljcppflpjdhdpjidgelopcmmbbdbh": {
   "name": "Geolocation Spoofing. Fake Location for Google Maps & Search by GTrack",
-  "users": 10000,
-  "ratings": 30,
-  "rating": 4.7,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "dgdbdodafgaeifgajaajohkjjgobcgje": {
   "name": "GeoSpoof: Spoof Geolocation & Timezone",
-  "users": 10000,
-  "ratings": 33,
-  "rating": 4.5,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Privacy & Security",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "jlbdnalnhlklpghiofhdbjhkggiepgem": {
   "name": "Geometry Dash Lite Game",
-  "users": 100000,
-  "ratings": 117,
-  "rating": 3.9,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Games",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "ciajnfanflofkddjdanppgnlpkkdclln": {
   "name": "Geotrack Email Tracking with Geolocation",
-  "users": 10000,
-  "ratings": 94,
-  "rating": 4.2,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "lfncinhjhjgebfnnblppmbmkgjgifhdf": {
   "name": "IP Address & Geolocation",
-  "users": 10000,
-  "ratings": 44,
-  "rating": 4,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-16"
  },
  "jlalnhjkfiogoeonamcnngdndjbneina": {
   "name": "AI Toolbox: Folders, Prompts, Advanced Search & Export for AI Chats",
@@ -3500,7 +3500,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-16",
+  "desc": "LinkedIn profile scraper and Sales Navigator scraper. Export profiles, jobs, posts, companies to Excel or CSV · by Mastros"
  },
  "llogocfjnpmiphagakjaldpfiakhbcfo": {
   "name": "S-Market Scraper: Export Products, Reviews, Stores & More",
@@ -3882,11 +3883,11 @@
  },
  "nhnklpmacmdgkajkfkfojdjfnhabkdii": {
   "name": "SEO Scanner",
-  "users": 543,
+  "users": 552,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-16"
  },
  "joghhmillegffhdickcggppidiheckgl": {
   "name": "ThreadMine - Comment & Market Research Scraper",
@@ -4029,11 +4030,11 @@
  },
  "edofdmagoenlofkchbnclldojhjmhoda": {
   "name": "SEO & GEO Helper by Farbentour",
-  "users": 26,
+  "users": 21,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-16"
  },
  "gkkhpjiicjfoblocffiigpbbphbbojom": {
   "name": "a14y (Agent Readability)",
@@ -4058,7 +4059,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-16",
+  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4360,7 +4362,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-16",
+  "desc": "Export a Reddit thread with every comment and reply to Markdown or JSON. Free and open source, no account."
  },
  "oibkijfhejabebnhbbmemjajnbebklhm": {
   "name": "Estimate Auditor by Auto AI Services",
@@ -4698,11 +4701,11 @@
  },
  "ocdcdmgmmininmfflllfnakblabbjebo": {
   "name": "X Geo Filter PRO: Country Flags & Location Filter",
-  "users": 81,
+  "users": 82,
   "ratings": 0,
   "rating": null,
   "category": "Functionality & UI",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-16",
   "desc": "See country flags on X and filter posts by country or region."
  },
  "mmpofppeaifljhpoopdnjmiaaaojmepj": {
@@ -4711,7 +4714,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-16",
+  "desc": "Extract Facebook Post and Video Comments, Export Facebook post comment list to CSV / Excel file."
  },
  "gglakldnncaidfodbmpaodhdknnlkjbb": {
   "name": "Google Search - Geolocation & Language Change",
@@ -4719,7 +4723,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-16"
  },
  "pgpceehniobkmpffegbmpcbopkfogcci": {
   "name": "Google Docs Quick Create",
@@ -5052,6 +5056,22 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
+  "fetched": "2026-12-16"
+ },
+ "plkchdgfddibghnpiailmjldenalfmcl": {
+  "name": "SEO & GEO Inspector",
+  "users": 443,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-16"
+ },
+ "cfinbgkhohchnlpcgkkjnngcpeaojcbe": {
+  "name": "Instant Table to CSV & Excel Exporter",
+  "users": 4,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
   "fetched": "2026-12-16"
  }
 }
