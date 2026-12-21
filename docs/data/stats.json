@@ -888,12 +888,12 @@
   "desc": "Analyze your on-page SEO in one click, get customized suggestions and improve your rankings. Use our SEO Checker Tool, it's free!"
  },
  "jlpekbgkabemhlhbdopjnlkhlcligcei": {
-  "name": "Generative Engine Optimization (GEO) & AI SEO – ChatGPT & Search Auditor",
-  "users": 123,
+  "name": "AI Crawler & GEO Audit by Brand Armor AI",
+  "users": 134,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-21",
   "desc": "See what AI crawlers can read. Find the biggest issue, copy a fix, and recheck after deploying. Free, no sign-up."
  },
  "plapfpdidbiggnbbalgenioachaaomdp": {
@@ -1044,11 +1044,11 @@
  },
  "hplonehjndoieigklnhhfgppncmiloba": {
   "name": "Beetroot SEO & GEO Toolkit",
-  "users": 31,
+  "users": 36,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-21"
  },
  "gpgkihaonhnhfabcmgnmkjlmoegfkbne": {
   "name": "Readability Read Aloud",
@@ -1145,11 +1145,11 @@
  },
  "khaempjoofaoicpajnkggmabpldhbdek": {
   "name": "SEO/GEO Analyzer",
-  "users": 166,
+  "users": 187,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-21"
  },
  "ihdobppgelceaoeojmhpmbnaljhhmhlc": {
   "name": "Spoof Geolocation",
@@ -1182,7 +1182,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-21",
   "desc": "The Eye into AI Readiness. We help you see how AI perceives your digital presence. 100% local analysis."
  },
  "idkdnjinmoheapbfcfjhohklpbfbhmfo": {
@@ -1843,12 +1843,11 @@
  },
  "hfaogcocddbcafkdeemcdphdjhllfmof": {
   "name": "SEO Health Checker - On-Page SEO Audit",
-  "users": 652,
+  "users": 662,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13",
-  "desc": "SEO Health Checker audits on-page SEO in one click. Check meta tags, headings, links, schema, images, keyword density and SEO health"
+  "fetched": "2026-12-21"
  },
  "dbnglnnbljaecjccjdigofnpfpjmefcg": {
   "name": "OnPage SEO Analyzer",
@@ -1869,12 +1868,11 @@
  },
  "dlepebghjlnddgihakmnpoiifjjpmomh": {
   "name": "Revision History: Writing Process Visibility for Google Docs & Slides",
-  "users": 300000,
-  "ratings": 240,
-  "rating": 4.1,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Education",
-  "fetched": "2026-12-03",
-  "desc": "Built for teachers: See how students write, not just what they wrote. View the writing process in Google Docs & Slides."
+  "fetched": "2026-12-21"
  },
  "dlochbbpenhmgcaaikpofpicfgnejfdb": {
   "name": "On Page SEO Quick Fix",
@@ -2414,8 +2412,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13",
-  "desc": "Scrape every comment on any Instagram post: username, text, likes and timestamp, exported to Excel, CSV or JSON."
+  "fetched": "2026-12-21"
  },
  "ikhgaepfjohjkiofcfepblfnodgboijp": {
   "name": "YouTube Comment Scraper: TubeHarvest",
@@ -2539,8 +2536,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-13",
-  "desc": "Web data extraction tool with an easy point-and-click interface for modern web"
+  "fetched": "2026-12-21"
  },
  "bhgobenflkkhfcgkikejaaejenoddcmo": {
   "name": "Scrape Similar",
@@ -2582,8 +2578,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-13",
-  "desc": "Instant Data Scraper extracts data from web pages and exports it as Excel or CSV files"
+  "fetched": "2026-12-21"
  },
  "nalfbkpbaiicpchegjkkebpogfdmliba": {
   "name": "Click and Scrape",
@@ -2807,7 +2802,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Data Scraper extracts data out of HTML web pages and imports it into Microsoft Excel spreadsheets"
  },
  "lmcjapacpcbakmehggpnjofhofjdmaib": {
   "name": "CrawlRadar - AI SEO Checker & GEO Audit",
@@ -2912,8 +2908,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13",
-  "desc": "Check AEO/GEO AI content visibility and EEAT signals in your content."
+  "fetched": "2026-12-21"
  },
  "nhommoahpjgkbkhphkbfbbfaieafbjpj": {
   "name": "Advanced SEO/GEO Audit & Rank Checker",
@@ -2993,7 +2988,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "AI Powered Website SEO Audit Tool, White Label SEO Reports, competitor insights & actionable SEO analysis."
  },
  "deknpinnpnjceljenoaoelhnhobkfcef": {
   "name": "Visual SEO Audit – On-Page, GDPR & CMS Detector",
@@ -3001,7 +2997,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "SEO audit with consent tests, schema review, markup checks, PDF export and CMS detection."
  },
  "bkgpmdgdehhncelfaajelmnbmlefmnim": {
   "name": "SEOptimer - SEO Audit Tool",
@@ -3185,12 +3182,11 @@
  },
  "jmmpfgccpogmkamlcljfhjedggnodohn": {
   "name": "Open with Google Docs",
-  "users": 10000,
-  "ratings": 640,
-  "rating": 3.7,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Education",
-  "fetched": "2026-12-03",
-  "desc": "https://open-with-word.freefinancetools.net/"
+  "fetched": "2026-12-21"
  },
  "ebkhdpijgjfcppomllgombjmfdgfgjhk": {
   "name": "JSON to CSV - Fast JSON Converter",
@@ -3203,12 +3199,11 @@
  },
  "onjjpeonkbenaglclaageiidffmfemco": {
   "name": "Google Docs New",
-  "users": 10000,
-  "ratings": 34,
-  "rating": 4.6,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-03",
-  "desc": "Try Google Docs New: Easily create new Docs, Google Forms, Spreadsheets and access Drive right from your browser."
+  "fetched": "2026-12-21"
  },
  "ddhapigfimgikaeghanpacikpdiakgbk": {
   "name": "YouTube Data Scraper - Videos, Comments",
@@ -3220,30 +3215,27 @@
  },
  "ehheehdbnpeaedppgmcidomodlfggjkg": {
   "name": "1 Click Google Docs",
-  "users": 10000,
-  "ratings": 81,
-  "rating": 4.1,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-03",
-  "desc": "1 click to create new Google Docs."
+  "fetched": "2026-12-21"
  },
  "bldgenmjegcnjebiongilahhcjldgmlm": {
   "name": "Google Docs Quick Create",
-  "users": 400000,
-  "ratings": 326,
-  "rating": 4.4,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-03",
-  "desc": "Create new Documents for Google Drive from your browser bar."
+  "fetched": "2026-12-21"
  },
  "gfnpoanknpcndnafohkeooladnhphone": {
   "name": "Text to Speech Google Docs",
-  "users": 50000,
-  "ratings": 90,
-  "rating": 3.8,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-03",
-  "desc": "Read your Google Docs and web pages aloud in a natural voice using Text to Speech Google Docs, hands-free while you work."
+  "fetched": "2026-12-21"
  },
  "oibghjgooccojibfacdonaoipegckdeg": {
   "name": "ChatGPT to Google Docs, Word or PDF",
@@ -3265,12 +3257,11 @@
  },
  "lgjhepbpjcmfmjlpkkdjlbgomamkgonb": {
   "name": "Google Docs Dark Mode",
-  "users": 900000,
-  "ratings": 1500,
-  "rating": 3.6,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-03",
-  "desc": "A native-looking dark theme for Google Docs, with optional dark pages."
+  "fetched": "2026-12-21"
  },
  "gbkeegbaiigmenfmjfclcdgdpimamgkj": {
   "name": "Office Editing for Docs, Sheets & Slides",
@@ -3296,7 +3287,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Scrape Amazon reviews and export them to CSV with AmaReviews."
  },
  "ohhaggaagolandkankmgonjbbcaiecoo": {
   "name": "Scraper: CSV/XML",
@@ -3313,7 +3305,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "A simple tool to export shopify product data to cvs / excel, and automaticaly download images."
  },
  "jlpbcipnblkplgadjnmhnoglncgafpho": {
   "name": "Turbo Scraper: Web Scraper to Excel & CSV",
@@ -3330,7 +3323,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "One click to extract item reviews or shop reviews into CSV. Export comments, ratings, variations, images, and more."
  },
  "dhmnoogboolmehljgkmoigbldodbkfhi": {
   "name": "FREE Twitter (X) Social Data Scraper - Instantly export Tweets as CSV",
@@ -3338,7 +3332,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Social Networking",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Easily scrape and export tweet data from X (Twitter) as you scroll your timeline, and export as CSV. Undetectable and safe to use!"
  },
  "dlemeoaifpmgaicpccdhkhaeepeaamaa": {
   "name": "Posts & Comments Exporter for Facebook",
@@ -3513,12 +3508,11 @@
  },
  "jccgjnbkibbigimcfohndjbakjhelfoo": {
   "name": "Reddit Summarizer – AI Thread & Post Analyzer",
-  "users": 434,
+  "users": 440,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13",
-  "desc": "Instantly summarize any Reddit thread, subreddit, or search result and chat with AI to dig deeper"
+  "fetched": "2026-12-21"
  },
  "kamnakncpfpgjoimaonmcnmiaankkgmg": {
   "name": "Reddit Thread Intelligence",
@@ -3737,8 +3731,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13",
-  "desc": "Free audit of the site in your tab: Lighthouse scores, SEO, AI readability, top fixes and a comparison with countries we scanned."
+  "fetched": "2026-12-21"
  },
  "pclikachjdgaabokjaffogihmhcllhek": {
   "name": "SEO Auditor",
@@ -3973,7 +3966,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-10"
+  "fetched": "2026-12-21"
  },
  "ihkakaeigoickmeikiliahhgfcmnlema": {
   "name": "Reddit Thread → LLM",
@@ -4074,8 +4067,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08",
-  "desc": "Easily extract and export comments from Instagram posts with one click."
+  "fetched": "2026-12-21"
  },
  "cjfnjomdphkfpgojobdpfjokdkmegagi": {
   "name": "Listing Scraper: Export Marketplace Items to CSV/Excel",
@@ -4083,7 +4075,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Export marketplace listings to CSV/Excel in seconds. No coding needed. All processing happens locally."
  },
  "ffcbhipkjioeiejkpeagiiadmckhoffl": {
   "name": "V-Thrift Scraper: Export Listings, Sellers, Reviews & More",
@@ -4134,7 +4127,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Alibaba Scraper: Extract Alibaba product details, supplier profiles & more. Export to CSV, JSON, XLSX effortlessly."
  },
  "hcpopknkidccgaabpljldkobdbdjpkbf": {
   "name": "TextHumanize — AI Text Humanizer",
@@ -4167,8 +4161,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-12",
-  "desc": "One-click audit for AI search readiness: GEO score, schema markup, structured data, LLM visibility, meta tags & technical SEO. Free."
+  "fetched": "2026-12-21"
  },
  "elofmphoehdbhkibcelahonkmpgchkgi": {
   "name": "Meta Tag Fetcher",
@@ -4264,11 +4257,11 @@
  },
  "fkiledhdnkccccbfkkfihkpeaedhndjo": {
   "name": "Orwellix Readability Checker",
-  "users": 9,
+  "users": 11,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-21"
  },
  "pldhljiohonnibeghbejdcaebjenekao": {
   "name": "Ultimate AI SEO & AEO Auditor",
@@ -4317,12 +4310,11 @@
  },
  "bcjfpjjgpkcpocedlbjagmeljmedlgpj": {
   "name": "Reddit Comments Export",
-  "users": 28,
+  "users": 31,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-13",
-  "desc": "Export Reddit comments to TXT format with one click"
+  "fetched": "2026-12-21"
  },
  "eihdkpfjcdegaahajjcindohhialmlod": {
   "name": "Subharvest: Reddit Research & Comment Scraper",
@@ -4548,7 +4540,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Export WooCommerce products and categories to CSV in your browser. Free for 500 products; activate license for unlimited exports."
  },
  "lolkojgpkacbbmjeedapfbjigeciakek": {
   "name": "Social Scraper+",
@@ -4663,8 +4656,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-05",
-  "desc": "View, zoom, copy, and download images in Google Docs, Sheets, and Slides."
+  "fetched": "2026-12-21"
  },
  "gfpckpokncmbjiklkpioelkjdnfaalep": {
   "name": "Instagram Scraper: Export Followers, Comments & Posts to Excel/CSV",
@@ -4712,12 +4704,11 @@
  },
  "pgpceehniobkmpffegbmpcbopkfogcci": {
   "name": "Google Docs Quick Create",
-  "users": 657,
+  "users": 652,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-08",
-  "desc": "Instantly create Google Docs, Sheets, Slides, or Forms from your browser bar with one-click convenience."
+  "fetched": "2026-12-21"
  },
  "kfeikjioekokopelojmkphonaplofdoh": {
   "name": "SEO Analiz Aracı",
@@ -4988,11 +4979,11 @@
  },
  "hacnbfbgkajcnfjdcabgiffhamfiemnp": {
   "name": "AI Overview — Website Audit",
-  "users": 2,
+  "users": 0,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-21",
   "desc": "Start a website audit from your browser."
  },
  "nfadfikneemhmhdhkimjcpnaaimckndg": {
@@ -5035,7 +5026,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-16",
+  "desc": "SEO and GEO for any page: indexability, redirects, meta, headings, nofollow, JS vs HTML, hreflang, AI bots and entities in SERPs."
  },
  "cfinbgkhohchnlpcgkkjnngcpeaojcbe": {
   "name": "Instant Table to CSV & Excel Exporter",
@@ -5145,7 +5137,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Instantly check your website's SEO, analyze competitors and get advantage of powerful search analytics in one place."
  },
  "egkfjapokbfhhckkchkgngphcojcnclf": {
   "name": "Threadit - Analyse reddit threads with Claude and ChatGPT",
@@ -5153,6 +5146,15 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Analyse Reddit threads with Claude and ChatGPT."
+ },
+ "eplopeaefjbdhfmfmkolclkhaebbegnl": {
+  "name": "Free SEO, Local & GEO Dashboard",
+  "users": 12,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-21"
  }
 }
