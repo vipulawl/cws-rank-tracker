@@ -689,7 +689,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-23",
   "desc": "Audit on-page SEO, track AI search citations (ChatGPT & Perplexity), and optimize site health in one click."
  },
  "ibkclpciafdglkjkcibmohobjkcfkaef": {
@@ -748,11 +748,11 @@
  },
  "klikfnhgckggafkeplgnaibfjnolkhke": {
   "name": "AI Search Readiness: GEO & AEO Audit",
-  "users": 3,
+  "users": 4,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-23",
   "desc": "One-click GEO/AEO audit: can ChatGPT, Perplexity, Claude & Google AI find and cite this page? Score 0-100 + fixes. 100% local."
  },
  "mhbbalnfibmabcaooihefhkhdhbdledg": {
@@ -1023,7 +1023,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-20",
+  "desc": "Scan any website for AI search visibility, citation readiness, schema, content gaps, and optimization issues."
  },
  "hpmllfbpmmhjncbfofmkkgomjpfaocca": {
   "name": "AutoTDK - SEO Search Keyword Tool",
@@ -1477,7 +1478,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Instant website analysis, AI traffic insights, and SEO metrics at your fingertips."
  },
  "knedhblahbcfbdelhblenebocdpmhmcc": {
   "name": "RankKW – Etsy SEO, Keyword & Product Research",
@@ -1846,7 +1848,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-21",
+  "desc": "SEO Health Checker audits on-page SEO in one click. Check meta tags, headings, links, schema, images, keyword density and SEO health"
  },
  "dbnglnnbljaecjccjdigofnpfpjmefcg": {
   "name": "OnPage SEO Analyzer",
@@ -2197,7 +2200,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "download .JSON to .CSV or in other words; custom csv from json feeds or files."
  },
  "lgapdabmcijnfobnocanmbdjlopncefm": {
   "name": "CSV to JSON and JSON to CSV Converter Tool",
@@ -2232,7 +2236,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Allows to export Chrome history and bookmarks into JSON file, which can be converted to CSV/XLS/XLSX file at https://101editor.com"
  },
  "ejbofmhfeokakoppjaebnhkelpmpahal": {
   "name": "JSON to CSV",
@@ -3607,11 +3612,11 @@
  },
  "ffhkhmcjmbjkhfgjlnpndcpmljedfimd": {
   "name": "SEO Checker & AI Overview Audit — SEORANKLINK",
-  "users": 38,
+  "users": 40,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-11"
+  "fetched": "2026-12-23"
  },
  "ohcacdjapcfifeminommoikidkpcckdn": {
   "name": "Fanout Lens: AI Query Fan-Out Tracker for ChatGPT, Claude & Perplexity",
@@ -3759,7 +3764,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Accessibility",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Takes any text post and reformats it to a pleasant to read format."
  },
  "cjdnpofpilepklmoghcjaahebghjpfpk": {
   "name": "Reddit Posts for Websites",
@@ -3976,7 +3982,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Export the current Reddit post and its full comment tree as clean Markdown, ready to paste into an LLM."
  },
  "medmnaolpcggfcaibpgccpfecgbbhnfj": {
   "name": "Manual Web Scraper CSV",
@@ -4155,7 +4162,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Reddit posting tool: organize subreddits, titles, images & links. Content library, queue, analytics & assisted posting."
  },
  "fhjfafmclkkligpnfmdehiklekgnkkdm": {
   "name": "AI SEO & GEO Checker by webentity.ai",
@@ -4443,11 +4451,11 @@
  },
  "eoggknlipoebpkcceagjininomfdlced": {
   "name": "AI Search",
-  "users": 1000,
-  "ratings": 2,
-  "rating": 2.5,
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-23"
  },
  "cphfmdllmpidlnockhipnmlboainodcb": {
   "name": "Select to Search – AI Search for Selected Text (ChatGPT, Claude, Google)",
@@ -4738,7 +4746,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Generate llms.txt files for your website. Collect pages, add content, and create structured markdown files."
  },
  "hkfhiobimmpeimihkebmpmppjlkofjie": {
   "name": "LLMsTxt Generator",
@@ -4746,7 +4755,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Convert html pages to llms.txt format (markdown). LLMs read the generated llms.txt files to answer queries related to your pages."
  },
  "ppaknoehgmcpjhpjmbbclhmegelnpfim": {
   "name": "LLMs.txt Checker and LLMs-full.txt Finder",
@@ -4754,7 +4764,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Checks for the presence of llms.txt and llms-full.txt on the current website."
  },
  "klcihkijejcgnaiinaehcjbggamippej": {
   "name": "LLMs.txt Checker",
@@ -4762,7 +4773,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Check if websites implement llms.txt and llms-full.txt files"
  },
  "elcdpmdpgheofjmdjhaonbbjfdadibnm": {
   "name": "Website to LLMs.txt Markdown",
@@ -4770,7 +4782,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Convert any website into an LLMs.txt file. Automatically crawls and extracts content from all pages in markdown format."
  },
  "kobabmaojpooanphhogepogipcnajcao": {
   "name": "LLMs.txt Compliance Inspector",
@@ -4778,7 +4791,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Audits website llms.txt files for compliance with search crawler templates, showing scores and findings in a glassmorphic dashboard."
  },
  "fmbdkmgeiihkkdlbmdnmfidclollhjfm": {
   "name": "llms.txt Generator & Checker",
@@ -4786,7 +4800,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Check if websites have llms.txt and llms-full.txt files, or generate them using a browser-based crawler."
  },
  "picpaegbjfkmmhhojombcanapdepllfi": {
   "name": "llms.txt generator",
@@ -4803,7 +4818,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Instantly check if any website has llms.txt or llms-full.txt files and validate their format."
  },
  "gjklajcjphhcapldghmfpkglipeidnjd": {
   "name": "SEO Peeps : llms.txt Generator",
@@ -4811,7 +4827,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Scan any website and instantly generate a clean llms.txt file — structured context for LLMs, ready to copy or download."
  },
  "ekkcfgkmkbnpghcjmlhankdjmoaajgib": {
   "name": "Free Comment & Post Scraper: Instagram, Threads, FB, LinkedIn, X, Reddit",
@@ -4888,7 +4905,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-23"
  },
  "pnaccodkdidcnmconaaalcfmbjbgdccj": {
   "name": "SEO Audit - On-Page SEO Checker",
@@ -5185,5 +5202,29 @@
   "rating": null,
   "category": "Developer Tools",
   "fetched": "2026-12-22"
+ },
+ "ecnldkocbbhcclhgaenaciioihogbebe": {
+  "name": "alexturik AEO Checker",
+  "users": 9,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-23"
+ },
+ "bblekhglnefhjkiijknmooadanobeego": {
+  "name": "AEO Advice",
+  "users": 9,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-23"
+ },
+ "mmnggknejkpmmfddkmlffdlgdcjpacig": {
+  "name": "llms.txt validator",
+  "users": 20,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-23"
  }
 }

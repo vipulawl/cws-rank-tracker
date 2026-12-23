@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "market": "US",
  "ideas": [
   {
@@ -7,7 +7,7 @@
    "extensions": 10,
    "weight": 16.31,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -30,19 +30,19 @@
    "extensions": 10,
    "weight": 15.52,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
      "ldbppfeklooalaknhelcnhlchfcbpeej",
      "kicocbdllmfmfkejhgajphjadkickhji",
      "oilpphhcdlebpnbbkdpgopmfilhmnelb",
-     "lgapdabmcijnfobnocanmbdjlopncefm",
      "gdfliikdmfdjjcijgcpaijkajpcfcohe",
      "ooocckmjpnadmncfonogifcadcnkpifc",
-     "ebkhdpijgjfcppomllgombjmfdgfgjhk",
      "dpajdgienkfblebmemcndfobcelfmdcl",
+     "ebkhdpijgjfcppomllgombjmfdgfgjhk",
      "dcoegfodcnjofhjfbhegcgjgapeichlf",
+     "cikhhpjcfcganccgimdcohjgmhjbchco",
      "afcnkcoempmipgnobjegmilfmglciipj"
     ],
     "your_rank": null
@@ -50,10 +50,10 @@
   },
   {
    "phrase": "comment scraper",
-   "extensions": 10,
-   "weight": 14.51,
+   "extensions": 9,
+   "weight": 13.01,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -65,24 +65,24 @@
      "llcgplklkdgffjmhlidafnajbhbohgen",
      "ikhgaepfjohjkiofcfepblfnodgboijp",
      "mmpofppeaifljhpoopdnjmiaaaojmepj",
-     "ldhjpljmgnggmkpcgaicmocfoefbcojl",
-     "nogopabibhapbfcnlfeandndkalcjkik"
+     "nogopabibhapbfcnlfeandndkalcjkik",
+     "fapilkpfimgomhijjcjpdjomihnbeikj"
     ],
-    "your_rank": 38
+    "your_rank": 37
    }
   },
   {
    "phrase": "reddit comment",
-   "extensions": 9,
-   "weight": 14.34,
+   "extensions": 8,
+   "weight": 12.84,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
      "njmimaecgocggclbecipdimilidimlpl",
-     "mhophmekcaellddobbhpnagdanpplghb",
      "halllmdjninjohpckldgkaolbhgkfnpe",
+     "mhophmekcaellddobbhpnagdanpplghb",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
      "ahjjidbbielmekkaklabocljkljbmnlm",
      "nbfdoajmaaohkohdnbpjakamhcaaleco",
@@ -91,17 +91,17 @@
      "njalndcfgcolndhkmdkjihclbcnmomjl",
      "fapilkpfimgomhijjcjpdjomihnbeikj"
     ],
-    "your_rank": 16
+    "your_rank": 15
    }
   },
   {
    "phrase": "reddit comment scraper",
-   "extensions": 8,
-   "weight": 12.21,
+   "extensions": 7,
+   "weight": 10.71,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
-    "scanned": 26,
+    "scanned": 27,
     "top": [
      "ahjjidbbielmekkaklabocljkljbmnlm",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
@@ -122,9 +122,9 @@
    "extensions": 5,
    "weight": 7.73,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
-    "scanned": 29,
+    "scanned": 30,
     "top": [
      "ahjjidbbielmekkaklabocljkljbmnlm",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
@@ -132,10 +132,10 @@
      "mplmeaaphohfiacaahmbhpnpodpibkld",
      "ngnplckfmgkmjgeonfmhifhccibdpdaj",
      "omddmnandnllhlannofplhbhnfojfbai",
-     "boelpejhcjaadefljbmgecklannljajn",
      "iokahbjkngpadmbkpebldpmbcgfphlmf",
-     "ncodhjooodnjhalfaeafkodmllkeence",
-     "bfecofhokehaehmfkcbccdabfddaoafg"
+     "boelpejhcjaadefljbmgecklannljajn",
+     "bfecofhokehaehmfkcbccdabfddaoafg",
+     "ncodhjooodnjhalfaeafkodmllkeence"
     ],
     "your_rank": 5
    }
@@ -145,7 +145,7 @@
    "extensions": 4,
    "weight": 6.43,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -154,11 +154,11 @@
      "pdeldjlcnhallaapdggcmhpailpnnkmg",
      "llogocfjnpmiphagakjaldpfiakhbcfo",
      "egkjbeenmmhlljfplbpgpdhjejliekik",
-     "gjkbeionfpaaikoiajieenooolipjnai",
      "cjfnjomdphkfpgojobdpfjokdkmegagi",
+     "gjkbeionfpaaikoiajieenooolipjnai",
      "kdpkkclmglikjnbdjilhlkiohkphlogo",
      "hfkbeccdhnjgebkogghipljafdjhicln",
-     "ddijhlpnokdnogjedjpemidaoicflael"
+     "lbcpionhfmakbodlmiaffgjdcgelhlcn"
     ],
     "your_rank": null
    }
@@ -168,22 +168,22 @@
    "extensions": 4,
    "weight": 6.04,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
      "hoolgoecmeegpbidbbcefgkjegdejibd",
-     "lnblpminojaaelpbaijpgpdkijkobcge",
-     "jdceogapnjfcfdklbpnllbmnjbfmfejk",
      "nbfdoajmaaohkohdnbpjakamhcaaleco",
+     "lnblpminojaaelpbaijpgpdkijkobcge",
      "bfecofhokehaehmfkcbccdabfddaoafg",
-     "cjdnpofpilepklmoghcjaahebghjpfpk",
-     "iddhhffcelpfhabboefminahhedcfamc",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
+     "iddhhffcelpfhabboefminahhedcfamc",
+     "cjdnpofpilepklmoghcjaahebghjpfpk",
      "dcgmbpoiboficlbjenkgdoccidgbolkh",
+     "njmimaecgocggclbecipdimilidimlpl",
      "kpffhggoghnmcbofgjdccdgflkodakkj"
     ],
-    "your_rank": null
+    "your_rank": 45
    }
   },
   {
@@ -191,22 +191,22 @@
    "extensions": 3,
    "weight": 5.94,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
-    "scanned": 29,
+    "scanned": 30,
     "top": [
      "ahjjidbbielmekkaklabocljkljbmnlm",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
      "bfecofhokehaehmfkcbccdabfddaoafg",
      "mplmeaaphohfiacaahmbhpnpodpibkld",
      "fapilkpfimgomhijjcjpdjomihnbeikj",
-     "ngnplckfmgkmjgeonfmhifhccibdpdaj",
      "iokahbjkngpadmbkpebldpmbcgfphlmf",
+     "ngnplckfmgkmjgeonfmhifhccibdpdaj",
      "omddmnandnllhlannofplhbhnfojfbai",
      "jfabifpbkaegcfmpjeegjmnlbakgpkno",
-     "efniilegnnepodaopmkbjaggfikpoobm"
+     "boelpejhcjaadefljbmgecklannljajn"
     ],
-    "your_rank": 6
+    "your_rank": 7
    }
   },
   {
@@ -214,18 +214,18 @@
    "extensions": 4,
    "weight": 5.81,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
      "lnblpminojaaelpbaijpgpdkijkobcge",
      "mhophmekcaellddobbhpnagdanpplghb",
-     "jdceogapnjfcfdklbpnllbmnjbfmfejk",
      "jpkbcfdgjeonipdpnoelcdpipgamcfhl",
      "clfjpihcilcibmeeemjmelifpiifigah",
      "efniilegnnepodaopmkbjaggfikpoobm",
-     "boelpejhcjaadefljbmgecklannljajn",
      "ahjjidbbielmekkaklabocljkljbmnlm",
+     "boelpejhcjaadefljbmgecklannljajn",
+     "jdceogapnjfcfdklbpnllbmnjbfmfejk",
      "bcjfpjjgpkcpocedlbjagmeljmedlgpj",
      "ngnplckfmgkmjgeonfmhifhccibdpdaj"
     ],
@@ -237,7 +237,7 @@
    "extensions": 3,
    "weight": 5.75,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -260,7 +260,7 @@
    "extensions": 3,
    "weight": 5.25,
    "tested": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "market": "US",
     "scanned": 50,
     "top": [
@@ -269,11 +269,11 @@
      "nndknepjnldbdbepjfgmncbggmopgden",
      "pdeldjlcnhallaapdggcmhpailpnnkmg",
      "ogfpocnjfnlddhnflkgaifnngkhnklif",
+     "iljlcicnmledkiggpimpohacbbahllmh",
      "fmdnlcggjjlfimafoocabeghllidbopg",
      "dhmnoogboolmehljgkmoigbldodbkfhi",
-     "iljlcicnmledkiggpimpohacbbahllmh",
      "igficbmjgmjjppmamikpjjmbjkffjgcb",
-     "menehnmlonblpnndcgncehnmhmggjgmc"
+     "jlpbcipnblkplgadjnmhnoglncgafpho"
     ],
     "your_rank": null
    }
@@ -300,6 +300,12 @@
     ],
     "your_rank": null
    }
+  },
+  {
+   "phrase": "posts comments",
+   "extensions": 3,
+   "weight": 3.64,
+   "tested": null
   }
  ],
  "store_suggestions": {
@@ -308,8 +314,6 @@
   "free reddit scraper": [],
   "reddit posts scraper": [],
   "reddit comments scraper": [],
-  "subreddit scraper": [
-   "Reddit Comment Scraper – Free Post & Subreddit Export to CSV | Subsift"
-  ]
+  "subreddit scraper": []
  }
 }
