@@ -1799,12 +1799,11 @@
  },
  "gedlmoffaoldkaepglmbpjjcbfkjadoh": {
   "name": "SEO Checker Pro - VSUDO",
-  "users": 37,
-  "ratings": 1,
-  "rating": 5,
+  "users": 29,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-11-17",
-  "desc": "Comprehensive SEO analysis tool for web pages from vsudo.net"
+  "fetched": "2026-12-24"
  },
  "icdlcbfmgeighnnidmijmgbginpnngkp": {
   "name": "One Click SEO Checker",
@@ -3488,12 +3487,11 @@
  },
  "kdpkkclmglikjnbdjilhlkiohkphlogo": {
   "name": "LinkedIn Scraper: Export Profiles, Jobs, Posts & Sales Navigator to Excel",
-  "users": 856,
+  "users": 914,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16",
-  "desc": "LinkedIn profile scraper and Sales Navigator scraper. Export profiles, jobs, posts, companies to Excel or CSV · by Mastros"
+  "fetched": "2026-12-24"
  },
  "llogocfjnpmiphagakjaldpfiakhbcfo": {
   "name": "S-Market Scraper: Export Products, Reviews, Stores & More",
@@ -3633,7 +3631,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-22",
+  "desc": "Hide AI Overviews and AI Mode on Google, home page included. Turn on Pre-AI Results to search before a year you choose. Unofficial."
  },
  "clfjpihcilcibmeeemjmelifpiifigah": {
   "name": "RExporter - Export Reddit Comments to CSV & Excel",
@@ -3725,11 +3724,11 @@
  },
  "gblklncgcjcinpjaaeafmmkjnfkihmfn": {
   "name": "Reddit Comment Scraper – Export to CSV + AI Brief",
-  "users": 37,
+  "users": 31,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "desc": "Export Reddit and Hacker News threads to CSV, JSON or Markdown, with an AI brief that cites comments. Not affiliated with Reddit."
  },
  "flkflbljppplfbfjfdpmocikbabcopld": {
@@ -3873,11 +3872,11 @@
  },
  "nhnklpmacmdgkajkfkfojdjfnhabkdii": {
   "name": "SEO Scanner",
-  "users": 552,
+  "users": 550,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-24"
  },
  "joghhmillegffhdickcggppidiheckgl": {
   "name": "ThreadMine - Comment & Market Research Scraper",
@@ -4012,27 +4011,27 @@
  },
  "eddibchfjpehgekmlcjdgajpbjmgeace": {
   "name": "Extension SEO NOIISE",
-  "users": 541,
+  "users": 527,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-24"
  },
  "edofdmagoenlofkchbnclldojhjmhoda": {
   "name": "SEO & GEO Helper by Farbentour",
-  "users": 21,
+  "users": 23,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-24"
  },
  "gkkhpjiicjfoblocffiigpbbphbbojom": {
   "name": "a14y (Agent Readability)",
-  "users": 52,
+  "users": 59,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "desc": "Score how well any website is readable by AI agents like ChatGPT, Claude, Copilot, and Cursor."
  },
  "gdiehgedkajfceipdgjebiijaplaeddl": {
@@ -4049,8 +4048,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16",
-  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
+  "fetched": "2026-12-24"
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4105,11 +4103,11 @@
  },
  "gggbpphhnmmdbcadgeaaidmnjncmcbca": {
   "name": "AI SEO Audit & SEO Inspector – AI Visibility Check",
-  "users": 16,
+  "users": 20,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "desc": "AI SEO checker for any page: meta, headings, schema, hreflang and sitemaps, plus an AI visibility audit of its site."
  },
  "elalpifhkopbcobekhiaglgkpfogojcn": {
@@ -4313,11 +4311,11 @@
  },
  "nfijchmapfphajphbbmlegmdkpbpdnbo": {
   "name": "SEO & AI Overview Auditor — AEO, GEO & Local SEO Suite",
-  "users": 12,
+  "users": 29,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "desc": "All-in-one AI SEO, AEO, GEO & AI Overview extension with Local GBP Maps, Meta/Google Ads Spy, YouTube SEO & PDF Reports."
  },
  "bcjfpjjgpkcpocedlbjagmeljmedlgpj": {
@@ -4691,21 +4689,20 @@
  },
  "ocdcdmgmmininmfflllfnakblabbjebo": {
   "name": "X Geo Filter PRO: Country Flags & Location Filter",
-  "users": 82,
+  "users": 86,
   "ratings": 0,
   "rating": null,
   "category": "Functionality & UI",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "desc": "See country flags on X and filter posts by country or region."
  },
  "mmpofppeaifljhpoopdnjmiaaaojmepj": {
   "name": "CommentExp - Scrape Comments",
-  "users": 542,
+  "users": 519,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-16",
-  "desc": "Extract Facebook Post and Video Comments, Export Facebook post comment list to CSV / Excel file."
+  "fetched": "2026-12-24"
  },
  "gglakldnncaidfodbmpaodhdknnlkjbb": {
   "name": "Google Search - Geolocation & Language Change",
@@ -4905,7 +4902,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-23"
+  "fetched": "2026-12-23",
+  "desc": "Open your browser to a smarter, safer and more beautiful Internet."
  },
  "pnaccodkdidcnmconaaalcfmbjbgdccj": {
   "name": "SEO Audit - On-Page SEO Checker",
@@ -5217,7 +5215,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-23"
+  "fetched": "2026-12-23",
+  "desc": "Answer Engine Optimization analysis tool"
  },
  "mmnggknejkpmmfddkmlffdlgdcjpacig": {
   "name": "llms.txt validator",
@@ -5226,5 +5225,31 @@
   "rating": null,
   "category": "Developer Tools",
   "fetched": "2026-12-23"
+ },
+ "dckkjdkegklfpphbokdebljhklcimmpm": {
+  "name": "AI Visibility Checker: who AI recommends instead of you",
+  "users": 6,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-24",
+  "desc": "See your AI search visibility: which brands AI assistants recommend instead of you, and why."
+ },
+ "ojcnilpbcfbacgcgnhjonhheecjjdbll": {
+  "name": "GeoPulse — GEO & Technical SEO Audit",
+  "users": 4,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2026-12-24"
+ },
+ "khjgadaobgbacncmfjpiaecgmfhagojg": {
+  "name": "AEO GEO Checker - Full SEO Audit 2027",
+  "users": 0,
+  "ratings": 0,
+  "rating": null,
+  "category": "Tools",
+  "fetched": "2026-12-24",
+  "desc": "Free AEO, GEO, AI Overviews & Discover checker with On-Page, Off-Page & Technical SEO audit, Excel (.xlsx), PDF & fix code."
  }
 }
