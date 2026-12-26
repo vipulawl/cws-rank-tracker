@@ -505,11 +505,11 @@
  },
  "hnncefiapdhgepkopljcddpojicakdij": {
   "name": "SEO Audit, Schema & H-Tag Validator (Optimax AI)",
-  "users": 235,
+  "users": 228,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-26",
   "desc": "Visualize H-tag structures, validate Schema JSON-LD, and fix Meta tags with local AI. A 100% private, all-in-one technical SEO audit"
  },
  "nmbdmhhbihficmgjnfnohnpkgpjkhfll": {
@@ -1170,12 +1170,12 @@
   "fetched": "2026-12-25"
  },
  "khohhpbfaomebldagmafncodgijmmbpc": {
-  "name": "SEO Scanner Pro AI – Page SEO Analyzer & Audit",
-  "users": 20,
+  "name": "SEO Scanner Pro AI – SEO Audit, Site Crawler & Technical SEO",
+  "users": 22,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-18"
+  "fetched": "2026-12-26"
  },
  "klikobpiafcccffdjcopegicnmhbopdb": {
   "name": "Multiscal AI Audit",
@@ -2226,7 +2226,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Transform CSV to JSON easily with our CSV converter. Streamline data integration and analysis effortlessly!"
  },
  "dcoegfodcnjofhjfbhegcgjgapeichlf": {
   "name": "101 Export History/Bookmarks to JSON/CSV*/XLS*",
@@ -2810,11 +2811,11 @@
  },
  "lmcjapacpcbakmehggpnjofhofjdmaib": {
   "name": "CrawlRadar - AI SEO Checker & GEO Audit",
-  "users": 5,
-  "ratings": 1,
-  "rating": 5,
+  "users": 7,
+  "ratings": 0,
+  "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-26"
  },
  "bighchjkhmbkekohphegfjchbjhglcon": {
   "name": "SEOwer Pro: SEO, GEO & AI Auditor",
@@ -3769,7 +3770,8 @@
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "When visiting a website, see if the URL has ever been posted on Reddit. Made by Agency Enterprise."
  },
  "gamgjpbikmeajffnfligjfoaimbnndji": {
   "name": "QuotedBy: GEO & AI Visibility Tracker for ChatGPT, Gemini & Perplexity",
@@ -3920,12 +3922,11 @@
  },
  "kihpekapchagbloaihlngmibbagoaefd": {
   "name": "AEO GEO SEO Inspector",
-  "users": 31,
-  "ratings": 3,
-  "rating": 5,
+  "users": 42,
+  "ratings": 0,
+  "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-20",
-  "desc": "See your page the way AI bots and Google do: AEO/GEO and SEO checks, SSR diff, llms.txt, schema and copy-paste fixes."
+  "fetched": "2026-12-26"
  },
  "gojpceecidcihnceohabpajddgjleaak": {
   "name": "AI Search Engine Optimization Checklist",
@@ -4242,7 +4243,8 @@
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Finds Reddit posts for URLs you visit"
  },
  "aaakambggljckoecfknkffdccamldccf": {
   "name": "Omni PageCheck — SEO & GEO Audit",
@@ -4457,7 +4459,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Search highlighted text instantly with ChatGPT, Claude, or Google. No copy-paste, no tab switching."
  },
  "ohdcmgeofgimmfmbbgdlphccoaodgeni": {
   "name": "Reddit Thread Summarizer",
@@ -4648,12 +4651,11 @@
  },
  "cikhhpjcfcganccgimdcohjgmhjbchco": {
   "name": "CSV to JSON Converter",
-  "users": 23,
+  "users": 21,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-18",
-  "desc": "A simple web interface for converting from CSV to JSON."
+  "fetched": "2026-12-26"
  },
  "jpbamfkmnggnnkeipgnomogpdclocibk": {
   "name": "Google Docs Image Zoom",
@@ -5059,7 +5061,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-17"
+  "fetched": "2026-12-26"
  },
  "djionihibanoailkaohdlfcjoleoblal": {
   "name": "EqualWeb – SEO & GEO Scanner",
@@ -5092,7 +5094,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Reddit to PDF - Export Reddit discussion threads as a clean PDF."
  },
  "oglhbomdekggkdkdhdddfhcifdomelpk": {
   "name": "Reddit Post Tools",
@@ -5134,7 +5137,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "desc": "Create an llms.txt file to guide AI models. The essential free tool for Generative Engine Optimization (GEO)."
  },
  "caggeglahalpgphncfnccepeecmljlef": {
   "name": "GEO/AEO Toolkit: Fan-out, GEO Audit, More",
@@ -5218,7 +5222,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-23"
+  "fetched": "2026-12-23",
+  "desc": "Check the current site's llms.txt against the llmstxt.org v2 spec, including the link relations on the live page."
  },
  "dckkjdkegklfpphbokdebljhklcimmpm": {
   "name": "AI Visibility Checker: who AI recommends instead of you",
@@ -5268,7 +5273,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Search Reddit saved posts and comments. Tag & export to CSV/JSON. Private, on your device. Keeps synced saves after the 1000 limit."
  },
  "hhnjhkdipnmoflkpmgmpakiimifkjhib": {
   "name": "Reddit Export - Export Comments, Posts & Threads to CSV, Excel, JSON",
@@ -5276,7 +5282,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Export Reddit comments, posts & threads to CSV, Excel or JSON. Paste links, click export on any post, preview first, no signup."
  },
  "nakakggjadaplmdehfaphhjffapeapai": {
   "name": "RedditDIG - Reddit Thread Intelligence & Search",
@@ -5284,6 +5291,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25"
+  "fetched": "2026-12-25",
+  "desc": "Dig deeper into any Reddit thread. Local discussion intelligence, statistical consensus, similarity search, and argument explorer."
  }
 }
