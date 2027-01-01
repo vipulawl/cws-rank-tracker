@@ -1477,7 +1477,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-31"
+  "fetched": "2026-12-31",
+  "desc": "Instant website analysis, AI traffic insights, and SEO metrics at your fingertips."
  },
  "knedhblahbcfbdelhblenebocdpmhmcc": {
   "name": "RankKW – Etsy SEO, Keyword & Product Research",
@@ -3469,7 +3470,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-30",
+  "desc": "Scrape Crunchbase companies,contacts,people,investors,acquisitions,funding,hubs,schools and events from searches to CSV/EXCEL/JSON"
  },
  "hfkbeccdhnjgebkogghipljafdjhicln": {
   "name": "A-Market Scraper: Export Products, Reviews, Variants & More",
@@ -3482,12 +3484,11 @@
  },
  "kdpkkclmglikjnbdjilhlkiohkphlogo": {
   "name": "LinkedIn Scraper: Export Profiles, Jobs, Posts & Sales Navigator to Excel",
-  "users": 914,
+  "users": 874,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-24",
-  "desc": "LinkedIn profile scraper and Sales Navigator scraper. Export profiles, jobs, posts, companies to Excel or CSV · by Mastros"
+  "fetched": "2027-01-01"
  },
  "llogocfjnpmiphagakjaldpfiakhbcfo": {
   "name": "S-Market Scraper: Export Products, Reviews, Stores & More",
@@ -3719,11 +3720,11 @@
  },
  "gblklncgcjcinpjaaeafmmkjnfkihmfn": {
   "name": "Reddit Comment Scraper – Export to CSV + AI Brief",
-  "users": 31,
+  "users": 32,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "Export Reddit and Hacker News threads to CSV, JSON or Markdown, with an AI brief that cites comments. Not affiliated with Reddit."
  },
  "flkflbljppplfbfjfdpmocikbabcopld": {
@@ -3867,11 +3868,11 @@
  },
  "nhnklpmacmdgkajkfkfojdjfnhabkdii": {
   "name": "SEO Scanner",
-  "users": 550,
+  "users": 535,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-24"
+  "fetched": "2027-01-01"
  },
  "joghhmillegffhdickcggppidiheckgl": {
   "name": "ThreadMine - Comment & Market Research Scraper",
@@ -4006,11 +4007,11 @@
  },
  "eddibchfjpehgekmlcjdgajpbjmgeace": {
   "name": "Extension SEO NOIISE",
-  "users": 527,
+  "users": 427,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-24"
+  "fetched": "2027-01-01"
  },
  "edofdmagoenlofkchbnclldojhjmhoda": {
   "name": "SEO & GEO Helper by Farbentour",
@@ -4022,11 +4023,11 @@
  },
  "gkkhpjiicjfoblocffiigpbbphbbojom": {
   "name": "a14y (Agent Readability)",
-  "users": 59,
+  "users": 49,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "Score how well any website is readable by AI agents like ChatGPT, Claude, Copilot, and Cursor."
  },
  "gdiehgedkajfceipdgjebiijaplaeddl": {
@@ -4043,8 +4044,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-24",
-  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
+  "fetched": "2027-01-01"
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4103,7 +4103,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "AI SEO checker for any page: meta, headings, schema, hreflang and sitemaps, plus an AI visibility audit of its site."
  },
  "elalpifhkopbcobekhiaglgkpfogojcn": {
@@ -4307,11 +4307,11 @@
  },
  "nfijchmapfphajphbbmlegmdkpbpdnbo": {
   "name": "SEO & AI Overview Auditor — AEO, GEO & Local SEO Suite",
-  "users": 29,
+  "users": 30,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "All-in-one AI SEO, AEO, GEO & AI Overview extension with Local GBP Maps, Meta/Google Ads Spy, YouTube SEO & PDF Reports."
  },
  "bcjfpjjgpkcpocedlbjagmeljmedlgpj": {
@@ -4685,21 +4685,20 @@
  },
  "ocdcdmgmmininmfflllfnakblabbjebo": {
   "name": "X Geo Filter PRO: Country Flags & Location Filter",
-  "users": 86,
+  "users": 77,
   "ratings": 0,
   "rating": null,
   "category": "Functionality & UI",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "See country flags on X and filter posts by country or region."
  },
  "mmpofppeaifljhpoopdnjmiaaaojmepj": {
   "name": "CommentExp - Scrape Comments",
-  "users": 519,
+  "users": 489,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-24",
-  "desc": "Extract Facebook Post and Video Comments, Export Facebook post comment list to CSV / Excel file."
+  "fetched": "2027-01-01"
  },
  "gglakldnncaidfodbmpaodhdknnlkjbb": {
   "name": "Google Search - Geolocation & Language Change",
@@ -4776,7 +4775,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-31"
+  "fetched": "2026-12-31",
+  "desc": "Convert any website into an LLMs.txt file. Automatically crawls and extracts content from all pages in markdown format."
  },
  "kobabmaojpooanphhogepogipcnajcao": {
   "name": "LLMs.txt Compliance Inspector",
@@ -4811,7 +4811,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-31"
+  "fetched": "2026-12-31",
+  "desc": "Instantly check if any website has llms.txt or llms-full.txt files and validate their format."
  },
  "gjklajcjphhcapldghmfpkglipeidnjd": {
   "name": "SEO Peeps : llms.txt Generator",
@@ -5205,12 +5206,11 @@
  },
  "bblekhglnefhjkiijknmooadanobeego": {
   "name": "AEO Advice",
-  "users": 9,
+  "users": 11,
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2026-12-23",
-  "desc": "Answer Engine Optimization analysis tool"
+  "fetched": "2027-01-01"
  },
  "mmnggknejkpmmfddkmlffdlgdcjpacig": {
   "name": "llms.txt validator",
@@ -5240,11 +5240,11 @@
  },
  "khjgadaobgbacncmfjpiaecgmfhagojg": {
   "name": "AEO GEO Checker - Full SEO Audit 2027",
-  "users": 0,
+  "users": 34,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-24",
+  "fetched": "2027-01-01",
   "desc": "Free AEO, GEO, AI Overviews & Discover checker with On-Page, Off-Page & Technical SEO audit, Excel (.xlsx), PDF & fix code."
  },
  "efmefiamaenbhapmkfmcibibdkkombag": {
@@ -5424,5 +5424,22 @@
   "rating": null,
   "category": "Workflow & Planning",
   "fetched": "2026-12-31"
+ },
+ "imbbfmedppcheedclfddhfmfhdaplpeo": {
+  "name": "AEO Chief — Free AI SEO & GEO Audit, Action Plan & Report",
+  "users": 19,
+  "ratings": 0,
+  "rating": null,
+  "category": "Developer Tools",
+  "fetched": "2027-01-01",
+  "desc": "Instant AEO, GEO, schema, AI crawler, and technical SEO audits with prioritized action plans and reports — 100% free and local."
+ },
+ "onglbklimdjicpdadjieknodkkmjldoa": {
+  "name": "Reddit Enhancer",
+  "users": null,
+  "ratings": 0,
+  "rating": null,
+  "category": "Functionality & UI",
+  "fetched": "2027-01-01"
  }
 }
