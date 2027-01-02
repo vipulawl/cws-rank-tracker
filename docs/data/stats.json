@@ -863,11 +863,11 @@
  },
  "hlhggdicoaicidijkijbgbpjhnbhnjal": {
   "name": "SEOWiser — SEO & AI Visibility Analyzer",
-  "users": 50,
+  "users": 47,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-02",
   "desc": "Complete on-page SEO and AI visibility audit. Scoring AI access, schema, content, and readability like Lighthouse + AI crawler."
  },
  "hlngmmdolgbdnnimbmblfhhndibdipaf": {
@@ -2221,12 +2221,11 @@
  },
  "dpajdgienkfblebmemcndfobcelfmdcl": {
   "name": "CSV to JSON - Free CSV Converter",
-  "users": 47,
+  "users": 42,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
-  "desc": "Transform CSV to JSON easily with our CSV converter. Streamline data integration and analysis effortlessly!"
+  "fetched": "2027-01-02"
  },
  "dcoegfodcnjofhjfbhegcgjgapeichlf": {
   "name": "101 Export History/Bookmarks to JSON/CSV*/XLS*",
@@ -3005,12 +3004,11 @@
  },
  "bkgpmdgdehhncelfaajelmnbmlefmnim": {
   "name": "SEOptimer - SEO Audit Tool",
-  "users": 702,
+  "users": 656,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
-  "desc": "Analyze any website with SEOptimer - Click the icon to get an instant SEO Audit."
+  "fetched": "2027-01-02"
  },
  "mekjdhoenipabelfjjhgmoccjpllinkk": {
   "name": "SEO Meta Tags & OG Previewer",
@@ -3488,7 +3486,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2027-01-01"
+  "fetched": "2027-01-01",
+  "desc": "LinkedIn profile scraper and Sales Navigator scraper. Export profiles, jobs, posts, companies to Excel or CSV · by Mastros"
  },
  "llogocfjnpmiphagakjaldpfiakhbcfo": {
   "name": "S-Market Scraper: Export Products, Reviews, Stores & More",
@@ -3764,12 +3763,11 @@
  },
  "cjdnpofpilepklmoghcjaahebghjpfpk": {
   "name": "Reddit Posts for Websites",
-  "users": 28,
+  "users": 24,
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-25",
-  "desc": "When visiting a website, see if the URL has ever been posted on Reddit. Made by Agency Enterprise."
+  "fetched": "2027-01-02"
  },
  "gamgjpbikmeajffnfligjfoaimbnndji": {
   "name": "QuotedBy: GEO & AI Visibility Tracker for ChatGPT, Gemini & Perplexity",
@@ -3999,11 +3997,11 @@
  },
  "ggnnihoahgjhdgealcpdbdnbelcjlmkl": {
   "name": "GEO-инспектор — AI аудит сайта",
-  "users": 11,
+  "users": 10,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-11-21"
+  "fetched": "2027-01-02"
  },
  "eddibchfjpehgekmlcjdgajpbjmgeace": {
   "name": "Extension SEO NOIISE",
@@ -4044,7 +4042,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2027-01-01"
+  "fetched": "2027-01-01",
+  "desc": "Analyze on-page SEO, technical signals, schema, performance, links, SSL, and AI-readiness. Optional APIs add DA/PA and AI tips."
  },
  "cikjldfjpiffkjmcnhfiknpipknijpep": {
   "name": "RingGPT - Manage ChatGPT | Claude | Perplexity Conversations",
@@ -4225,7 +4224,7 @@
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25"
+  "fetched": "2027-01-02"
  },
  "mjfhomkmmhciphccefohghbdhnghpinh": {
   "name": "AgentReady GEO Auditor",
@@ -4237,12 +4236,11 @@
  },
  "dcgmbpoiboficlbjenkgdoccidgbolkh": {
   "name": "Reddit Post Finder",
-  "users": 37,
+  "users": 36,
   "ratings": 0,
   "rating": null,
   "category": "News & Weather",
-  "fetched": "2026-12-25",
-  "desc": "Finds Reddit posts for URLs you visit"
+  "fetched": "2027-01-02"
  },
  "aaakambggljckoecfknkffdccamldccf": {
   "name": "Omni PageCheck — SEO & GEO Audit",
@@ -4394,11 +4392,11 @@
  },
  "opapkmiipgoifnobkljfckomflbedkkf": {
   "name": "CrawlHunt SEO & AEO Audit",
-  "users": 28,
+  "users": 31,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-02",
   "desc": "Audit SEO and AEO, check PageSpeed and review Search Console data in a side panel to improve visibility in search and AI search."
  },
  "epkodncaehhohnhaodkfcpjonabkegnj": {
@@ -4454,12 +4452,11 @@
  },
  "cphfmdllmpidlnockhipnmlboainodcb": {
   "name": "Select to Search – AI Search for Selected Text (ChatGPT, Claude, Google)",
-  "users": 230,
+  "users": 207,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
-  "desc": "Search highlighted text instantly with ChatGPT, Claude, or Google. No copy-paste, no tab switching."
+  "fetched": "2027-01-02"
  },
  "ohdcmgeofgimmfmbbgdlphccoaodgeni": {
   "name": "Reddit Thread Summarizer",
@@ -4580,11 +4577,11 @@
  },
  "mhkbhjpkhpldpkhcimlbfjmpjckalbbn": {
   "name": "Reddit Comment Exporter & Scraper — CSV, Excel, JSON, Docs",
-  "users": 139,
+  "users": 137,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-02",
   "desc": "Export every comment from any Reddit thread to CSV, Excel, JSON or Google Docs in one click. No API key. Replies stay nested."
  },
  "kckodalljfgoonlfdldckeipagknkbbn": {
@@ -4698,7 +4695,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2027-01-01"
+  "fetched": "2027-01-01",
+  "desc": "Extract Facebook Post and Video Comments, Export Facebook post comment list to CSV / Excel file."
  },
  "gglakldnncaidfodbmpaodhdknnlkjbb": {
   "name": "Google Search - Geolocation & Language Change",
@@ -4830,7 +4828,7 @@
   "rating": null,
   "category": "Workflow & Planning",
   "fetched": "2026-12-28",
-  "desc": "Social media scraper for posts, comments and replies. Preview one collection free; exporting to Excel or CSV needs a paid plan."
+  "desc": "Social media scraper for posts, comments and replies. Collect them from the pages you open and export to Excel or CSV."
  },
  "ehienpniohnamjikjlknbgkacdbdicck": {
   "name": "Reddit Post and Comment Reader",
@@ -5088,12 +5086,11 @@
  },
  "ecekheeohcohffhfobjbnkffekmheage": {
   "name": "ThreadIT: Reddit to PDF Exporter",
-  "users": 190,
+  "users": 178,
   "ratings": 0,
   "rating": null,
   "category": "Workflow & Planning",
-  "fetched": "2026-12-25",
-  "desc": "Reddit to PDF - Export Reddit discussion threads as a clean PDF."
+  "fetched": "2027-01-02"
  },
  "oglhbomdekggkdkdhdddfhcifdomelpk": {
   "name": "Reddit Post Tools",
@@ -5210,7 +5207,8 @@
   "ratings": 0,
   "rating": null,
   "category": "Developer Tools",
-  "fetched": "2027-01-01"
+  "fetched": "2027-01-01",
+  "desc": "Answer Engine Optimization analysis tool"
  },
  "mmnggknejkpmmfddkmlffdlgdcjpacig": {
   "name": "llms.txt validator",
@@ -5274,21 +5272,19 @@
  },
  "hhnjhkdipnmoflkpmgmpakiimifkjhib": {
   "name": "Reddit Export - Export Comments, Posts & Threads to CSV, Excel, JSON",
-  "users": 0,
+  "users": 2,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
-  "desc": "Export Reddit comments, posts & threads to CSV, Excel or JSON. Paste links, click export on any post, preview first, no signup."
+  "fetched": "2027-01-02"
  },
  "nakakggjadaplmdehfaphhjffapeapai": {
   "name": "RedditDIG - Reddit Thread Intelligence & Search",
-  "users": 21,
+  "users": 18,
   "ratings": 0,
   "rating": null,
   "category": "Tools",
-  "fetched": "2026-12-25",
-  "desc": "Dig deeper into any Reddit thread. Local discussion intelligence, statistical consensus, similarity search, and argument explorer."
+  "fetched": "2027-01-02"
  },
  "oacdfcmbkhgjfnappihakddfcmjddfck": {
   "name": "LLMS.txt Generator Lite",
